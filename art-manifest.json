@@ -1081,5 +1081,2657 @@
       214
     ],
     "method": "capa articulada"
+  },
+  "v3_jumpstart_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      14,
+      254,
+      67,
+      340
+    ],
+    "size": [
+      48,
+      57
+    ],
+    "anchor": [
+      37.0,
+      23.0
+    ]
+  },
+  "v3_jumpstart_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      67,
+      254,
+      121,
+      340
+    ],
+    "size": [
+      44,
+      60
+    ],
+    "anchor": [
+      35.0,
+      21.0
+    ]
+  },
+  "v3_jumpstart_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      121,
+      254,
+      174,
+      340
+    ],
+    "size": [
+      50,
+      65
+    ],
+    "anchor": [
+      30.0,
+      18.0
+    ]
+  },
+  "v3_jumpstart_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      174,
+      254,
+      225,
+      340
+    ],
+    "size": [
+      51,
+      64
+    ],
+    "anchor": [
+      32.0,
+      19.0
+    ]
+  },
+  "v3_jumpstart_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      225,
+      254,
+      275,
+      340
+    ],
+    "size": [
+      50,
+      64
+    ],
+    "anchor": [
+      33.0,
+      19.0
+    ]
+  },
+  "v3_jumpstart_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      275,
+      254,
+      325,
+      340
+    ],
+    "size": [
+      45,
+      63
+    ],
+    "anchor": [
+      36.0,
+      18.0
+    ]
+  },
+  "v3_rise_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      338,
+      254,
+      392,
+      340
+    ],
+    "size": [
+      48,
+      56
+    ],
+    "anchor": [
+      38.0,
+      17.5
+    ]
+  },
+  "v3_rise_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      445,
+      217,
+      497,
+      340
+    ],
+    "size": [
+      48,
+      89
+    ],
+    "anchor": [
+      37.0,
+      46.0
+    ]
+  },
+  "v3_rise_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      497,
+      217,
+      548,
+      340
+    ],
+    "size": [
+      47,
+      57
+    ],
+    "anchor": [
+      36.0,
+      17.0
+    ]
+  },
+  "v3_rise_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      548,
+      217,
+      601,
+      340
+    ],
+    "size": [
+      51,
+      57
+    ],
+    "anchor": [
+      34.0,
+      16.0
+    ]
+  },
+  "v3_rise_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      601,
+      217,
+      654,
+      340
+    ],
+    "size": [
+      45,
+      58
+    ],
+    "anchor": [
+      35.0,
+      17.0
+    ]
+  },
+  "v3_rise_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      654,
+      217,
+      707,
+      340
+    ],
+    "size": [
+      44,
+      58
+    ],
+    "anchor": [
+      35.0,
+      18.0
+    ]
+  },
+  "v3_fall_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      709,
+      254,
+      765,
+      340
+    ],
+    "size": [
+      47,
+      60
+    ],
+    "anchor": [
+      38.5,
+      18.0
+    ]
+  },
+  "v3_fall_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      765,
+      254,
+      821,
+      340
+    ],
+    "size": [
+      48,
+      63
+    ],
+    "anchor": [
+      37.0,
+      20.0
+    ]
+  },
+  "v3_fall_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      821,
+      254,
+      877,
+      340
+    ],
+    "size": [
+      46,
+      61
+    ],
+    "anchor": [
+      36.0,
+      19.0
+    ]
+  },
+  "v3_fall_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      877,
+      254,
+      932,
+      340
+    ],
+    "size": [
+      48,
+      61
+    ],
+    "anchor": [
+      37.0,
+      18.0
+    ]
+  },
+  "v3_fall_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      932,
+      254,
+      987,
+      340
+    ],
+    "size": [
+      46,
+      62
+    ],
+    "anchor": [
+      36.0,
+      18.0
+    ]
+  },
+  "v3_fall_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      987,
+      254,
+      1043,
+      340
+    ],
+    "size": [
+      47,
+      64
+    ],
+    "anchor": [
+      37.0,
+      23.0
+    ]
+  },
+  "v3_fall_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1043,
+      254,
+      1100,
+      340
+    ],
+    "size": [
+      45,
+      63
+    ],
+    "anchor": [
+      35.0,
+      19.0
+    ]
+  },
+  "v3_land_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1114,
+      254,
+      1168,
+      340
+    ],
+    "size": [
+      48,
+      61
+    ],
+    "anchor": [
+      38.0,
+      23.0
+    ]
+  },
+  "v3_land_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1168,
+      254,
+      1221,
+      340
+    ],
+    "size": [
+      48,
+      54
+    ],
+    "anchor": [
+      35.0,
+      24.0
+    ]
+  },
+  "v3_land_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1221,
+      254,
+      1274,
+      340
+    ],
+    "size": [
+      53,
+      54
+    ],
+    "anchor": [
+      37.0,
+      22.0
+    ]
+  },
+  "v3_land_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1274,
+      254,
+      1328,
+      340
+    ],
+    "size": [
+      54,
+      59
+    ],
+    "anchor": [
+      29.5,
+      20.0
+    ]
+  },
+  "v3_land_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1328,
+      254,
+      1382,
+      340
+    ],
+    "size": [
+      43,
+      68
+    ],
+    "anchor": [
+      33.0,
+      20.0
+    ]
+  },
+  "v3_land_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1382,
+      254,
+      1435,
+      340
+    ],
+    "size": [
+      47,
+      62
+    ],
+    "anchor": [
+      36.5,
+      17.0
+    ]
+  },
+  "v3_double_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      14,
+      371,
+      68,
+      459
+    ],
+    "size": [
+      48,
+      55
+    ],
+    "anchor": [
+      38.0,
+      22.0
+    ]
+  },
+  "v3_double_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      68,
+      371,
+      122,
+      459
+    ],
+    "size": [
+      43,
+      60
+    ],
+    "anchor": [
+      33.0,
+      18.0
+    ]
+  },
+  "v3_double_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      122,
+      371,
+      177,
+      459
+    ],
+    "size": [
+      42,
+      68
+    ],
+    "anchor": [
+      33.0,
+      25.0
+    ]
+  },
+  "v3_double_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      177,
+      341,
+      230,
+      459
+    ],
+    "size": [
+      44,
+      71
+    ],
+    "anchor": [
+      35.0,
+      32.0
+    ]
+  },
+  "v3_double_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      230,
+      341,
+      284,
+      459
+    ],
+    "size": [
+      44,
+      56
+    ],
+    "anchor": [
+      35.0,
+      15.0
+    ]
+  },
+  "v3_double_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      284,
+      341,
+      338,
+      459
+    ],
+    "size": [
+      44,
+      60
+    ],
+    "anchor": [
+      35.0,
+      18.0
+    ]
+  },
+  "v3_double_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      338,
+      341,
+      392,
+      459
+    ],
+    "size": [
+      44,
+      58
+    ],
+    "anchor": [
+      34.0,
+      16.0
+    ]
+  },
+  "v3_double_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      392,
+      341,
+      450,
+      459
+    ],
+    "size": [
+      48,
+      61
+    ],
+    "anchor": [
+      38.0,
+      20.0
+    ]
+  },
+  "v3_double_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      450,
+      341,
+      511,
+      459
+    ],
+    "size": [
+      51,
+      62
+    ],
+    "anchor": [
+      40.0,
+      22.0
+    ]
+  },
+  "v3_dash_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      540,
+      376,
+      632,
+      459
+    ],
+    "size": [
+      90,
+      59
+    ],
+    "anchor": [
+      66.5,
+      18.0
+    ]
+  },
+  "v3_dash_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      632,
+      376,
+      725,
+      459
+    ],
+    "size": [
+      93,
+      61
+    ],
+    "anchor": [
+      72.0,
+      19.0
+    ]
+  },
+  "v3_dash_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      725,
+      376,
+      814,
+      459
+    ],
+    "size": [
+      89,
+      62
+    ],
+    "anchor": [
+      71.0,
+      20.0
+    ]
+  },
+  "v3_dash_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      814,
+      376,
+      896,
+      459
+    ],
+    "size": [
+      82,
+      61
+    ],
+    "anchor": [
+      73.0,
+      19.0
+    ]
+  },
+  "v3_dash_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      896,
+      376,
+      979,
+      459
+    ],
+    "size": [
+      83,
+      60
+    ],
+    "anchor": [
+      57.0,
+      20.0
+    ]
+  },
+  "v3_dash_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      979,
+      376,
+      1062,
+      459
+    ],
+    "size": [
+      54,
+      57
+    ],
+    "anchor": [
+      41.0,
+      19.0
+    ]
+  },
+  "v3_hurt_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1058,
+      376,
+      1119,
+      459
+    ],
+    "size": [
+      53,
+      66
+    ],
+    "anchor": [
+      43.0,
+      18.0
+    ]
+  },
+  "v3_hurt_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1119,
+      376,
+      1179,
+      459
+    ],
+    "size": [
+      47,
+      63
+    ],
+    "anchor": [
+      38.0,
+      19.5
+    ]
+  },
+  "v3_hurt_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1179,
+      376,
+      1239,
+      459
+    ],
+    "size": [
+      51,
+      66
+    ],
+    "anchor": [
+      38.0,
+      20.0
+    ]
+  },
+  "v3_hurt_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1239,
+      376,
+      1300,
+      459
+    ],
+    "size": [
+      52,
+      63
+    ],
+    "anchor": [
+      42.0,
+      25.0
+    ]
+  },
+  "v3_hurt_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1300,
+      376,
+      1362,
+      459
+    ],
+    "size": [
+      52,
+      62
+    ],
+    "anchor": [
+      40.0,
+      21.0
+    ]
+  },
+  "v3_hurt_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1362,
+      376,
+      1428,
+      459
+    ],
+    "size": [
+      49,
+      61
+    ],
+    "anchor": [
+      39.0,
+      19.0
+    ]
+  },
+  "v3_defeat_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      10,
+      492,
+      69,
+      567
+    ],
+    "size": [
+      45,
+      67
+    ],
+    "anchor": [
+      34.0,
+      20.0
+    ]
+  },
+  "v3_defeat_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      69,
+      492,
+      126,
+      567
+    ],
+    "size": [
+      47,
+      71
+    ],
+    "anchor": [
+      36.0,
+      23.0
+    ]
+  },
+  "v3_defeat_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      126,
+      492,
+      180,
+      567
+    ],
+    "size": [
+      47,
+      55
+    ],
+    "anchor": [
+      36.0,
+      18.0
+    ]
+  },
+  "v3_defeat_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      180,
+      492,
+      233,
+      567
+    ],
+    "size": [
+      48,
+      46
+    ],
+    "anchor": [
+      38.5,
+      16.5
+    ]
+  },
+  "v3_defeat_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      233,
+      492,
+      284,
+      567
+    ],
+    "size": [
+      50,
+      41
+    ],
+    "anchor": [
+      39.0,
+      20.0
+    ]
+  },
+  "v3_defeat_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      284,
+      492,
+      335,
+      567
+    ],
+    "size": [
+      48,
+      39
+    ],
+    "anchor": [
+      37.0,
+      24.5
+    ]
+  },
+  "v3_defeat_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      335,
+      492,
+      386,
+      567
+    ],
+    "size": [
+      49,
+      42
+    ],
+    "anchor": [
+      39.0,
+      27.0
+    ]
+  },
+  "v3_chargeup_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      506,
+      492,
+      560,
+      569
+    ],
+    "size": [
+      48,
+      62
+    ],
+    "anchor": [
+      34.0,
+      22.0
+    ]
+  },
+  "v3_chargeup_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      560,
+      492,
+      619,
+      569
+    ],
+    "size": [
+      50,
+      67
+    ],
+    "anchor": [
+      36.5,
+      27.0
+    ]
+  },
+  "v3_chargeup_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      619,
+      492,
+      680,
+      569
+    ],
+    "size": [
+      47,
+      73
+    ],
+    "anchor": [
+      33.0,
+      33.0
+    ]
+  },
+  "v3_chargeup_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      680,
+      492,
+      737,
+      569
+    ],
+    "size": [
+      57,
+      69
+    ],
+    "anchor": [
+      33.0,
+      28.0
+    ]
+  },
+  "v3_chargeup_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      737,
+      492,
+      794,
+      569
+    ],
+    "size": [
+      57,
+      73
+    ],
+    "anchor": [
+      31.0,
+      32.0
+    ]
+  },
+  "v3_chargeup_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      794,
+      492,
+      852,
+      569
+    ],
+    "size": [
+      49,
+      75
+    ],
+    "anchor": [
+      33.0,
+      31.0
+    ]
+  },
+  "v3_chargeup_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      852,
+      492,
+      907,
+      569
+    ],
+    "size": [
+      50,
+      73
+    ],
+    "anchor": [
+      34.0,
+      30.0
+    ]
+  },
+  "v3_cast_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      925,
+      491,
+      979,
+      569
+    ],
+    "size": [
+      42,
+      61
+    ],
+    "anchor": [
+      30.0,
+      22.0
+    ]
+  },
+  "v3_cast_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      979,
+      491,
+      1033,
+      569
+    ],
+    "size": [
+      53,
+      62
+    ],
+    "anchor": [
+      30.5,
+      22.0
+    ]
+  },
+  "v3_cast_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1033,
+      491,
+      1087,
+      569
+    ],
+    "size": [
+      54,
+      62
+    ],
+    "anchor": [
+      31.0,
+      19.0
+    ]
+  },
+  "v3_cast_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1087,
+      491,
+      1139,
+      569
+    ],
+    "size": [
+      52,
+      66
+    ],
+    "anchor": [
+      29.0,
+      22.0
+    ]
+  },
+  "v3_cast_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1139,
+      491,
+      1191,
+      569
+    ],
+    "size": [
+      52,
+      70
+    ],
+    "anchor": [
+      29.0,
+      24.0
+    ]
+  },
+  "v3_cast_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1191,
+      491,
+      1245,
+      569
+    ],
+    "size": [
+      54,
+      74
+    ],
+    "anchor": [
+      29.0,
+      26.0
+    ]
+  },
+  "v3_slash_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      13,
+      598,
+      76,
+      669
+    ],
+    "size": [
+      51,
+      57
+    ],
+    "anchor": [
+      40.0,
+      20.0
+    ]
+  },
+  "v3_slash_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      76,
+      598,
+      141,
+      669
+    ],
+    "size": [
+      58,
+      56
+    ],
+    "anchor": [
+      40.0,
+      18.0
+    ]
+  },
+  "v3_slash_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      141,
+      598,
+      210,
+      669
+    ],
+    "size": [
+      66,
+      65
+    ],
+    "anchor": [
+      38.0,
+      27.5
+    ]
+  },
+  "v3_slash_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      210,
+      598,
+      278,
+      669
+    ],
+    "size": [
+      68,
+      61
+    ],
+    "anchor": [
+      41.0,
+      20.0
+    ]
+  },
+  "v3_slash_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      278,
+      598,
+      341,
+      669
+    ],
+    "size": [
+      63,
+      62
+    ],
+    "anchor": [
+      36.0,
+      23.0
+    ]
+  },
+  "v3_slash_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      341,
+      598,
+      403,
+      669
+    ],
+    "size": [
+      62,
+      65
+    ],
+    "anchor": [
+      39.0,
+      23.0
+    ]
+  },
+  "v3_slash_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      403,
+      598,
+      469,
+      669
+    ],
+    "size": [
+      66,
+      62
+    ],
+    "anchor": [
+      41.0,
+      21.0
+    ]
+  },
+  "v3_slash_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      469,
+      598,
+      534,
+      669
+    ],
+    "size": [
+      65,
+      65
+    ],
+    "anchor": [
+      40.0,
+      27.0
+    ]
+  },
+  "v3_slash_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      534,
+      598,
+      597,
+      669
+    ],
+    "size": [
+      63,
+      69
+    ],
+    "anchor": [
+      41.0,
+      22.0
+    ]
+  },
+  "v3_slash_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      597,
+      598,
+      656,
+      669
+    ],
+    "size": [
+      46,
+      60
+    ],
+    "anchor": [
+      36.0,
+      21.0
+    ]
+  },
+  "v3_slash2_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      671,
+      598,
+      727,
+      669
+    ],
+    "size": [
+      48,
+      56
+    ],
+    "anchor": [
+      39.0,
+      19.0
+    ]
+  },
+  "v3_slash2_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      727,
+      598,
+      786,
+      669
+    ],
+    "size": [
+      51,
+      56
+    ],
+    "anchor": [
+      35.0,
+      20.0
+    ]
+  },
+  "v3_slash2_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      786,
+      598,
+      850,
+      669
+    ],
+    "size": [
+      64,
+      57
+    ],
+    "anchor": [
+      47.0,
+      20.0
+    ]
+  },
+  "v3_slash2_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      850,
+      598,
+      916,
+      669
+    ],
+    "size": [
+      66,
+      61
+    ],
+    "anchor": [
+      50.0,
+      20.0
+    ]
+  },
+  "v3_slash2_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      916,
+      598,
+      978,
+      669
+    ],
+    "size": [
+      58,
+      60
+    ],
+    "anchor": [
+      48.0,
+      19.0
+    ]
+  },
+  "v3_slash2_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1225,
+      598,
+      1309,
+      669
+    ],
+    "size": [
+      84,
+      62
+    ],
+    "anchor": [
+      65.0,
+      24.0
+    ]
+  },
+  "v3_slash2_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1309,
+      598,
+      1373,
+      669
+    ],
+    "size": [
+      60,
+      64
+    ],
+    "anchor": [
+      50.0,
+      21.0
+    ]
+  },
+  "v3_slash2_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1373,
+      598,
+      1436,
+      669
+    ],
+    "size": [
+      48,
+      62
+    ],
+    "anchor": [
+      39.0,
+      23.0
+    ]
+  },
+  "v3_heavy_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      16,
+      699,
+      100,
+      783
+    ],
+    "size": [
+      54,
+      61
+    ],
+    "anchor": [
+      41.0,
+      18.0
+    ]
+  },
+  "v3_heavy_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      100,
+      699,
+      182,
+      783
+    ],
+    "size": [
+      68,
+      67
+    ],
+    "anchor": [
+      37.0,
+      22.0
+    ]
+  },
+  "v3_heavy_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      182,
+      699,
+      266,
+      783
+    ],
+    "size": [
+      84,
+      75
+    ],
+    "anchor": [
+      49.0,
+      30.0
+    ]
+  },
+  "v3_heavy_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      266,
+      699,
+      354,
+      783
+    ],
+    "size": [
+      88,
+      76
+    ],
+    "anchor": [
+      56.0,
+      30.0
+    ]
+  },
+  "v3_heavy_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      354,
+      699,
+      444,
+      783
+    ],
+    "size": [
+      90,
+      76
+    ],
+    "anchor": [
+      59.0,
+      30.0
+    ]
+  },
+  "v3_heavy_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      444,
+      699,
+      535,
+      783
+    ],
+    "size": [
+      90,
+      77
+    ],
+    "anchor": [
+      59.0,
+      30.0
+    ]
+  },
+  "v3_heavy_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      535,
+      699,
+      626,
+      783
+    ],
+    "size": [
+      73,
+      76
+    ],
+    "anchor": [
+      43.0,
+      31.0
+    ]
+  },
+  "v3_heavy_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      626,
+      699,
+      717,
+      783
+    ],
+    "size": [
+      87,
+      76
+    ],
+    "anchor": [
+      61.0,
+      30.0
+    ]
+  },
+  "v3_heavy_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      717,
+      699,
+      826,
+      783
+    ],
+    "size": [
+      92,
+      75
+    ],
+    "anchor": [
+      47.0,
+      32.0
+    ]
+  },
+  "v3_heavy_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1180,
+      699,
+      1271,
+      783
+    ],
+    "size": [
+      91,
+      68
+    ],
+    "anchor": [
+      52.5,
+      30.0
+    ]
+  },
+  "v3_heavy_10": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1271,
+      699,
+      1357,
+      783
+    ],
+    "size": [
+      85,
+      66
+    ],
+    "anchor": [
+      48.0,
+      26.0
+    ]
+  },
+  "v3_heavy_11": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1357,
+      699,
+      1447,
+      783
+    ],
+    "size": [
+      61,
+      60
+    ],
+    "anchor": [
+      50.0,
+      19.0
+    ]
+  },
+  "v3_flame_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      16,
+      814,
+      76,
+      853
+    ],
+    "size": [
+      42,
+      29
+    ],
+    "anchor": [
+      21.0,
+      14.5
+    ]
+  },
+  "v3_flame_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      76,
+      814,
+      138,
+      853
+    ],
+    "size": [
+      44,
+      29
+    ],
+    "anchor": [
+      22.0,
+      14.5
+    ]
+  },
+  "v3_flame_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      138,
+      814,
+      198,
+      853
+    ],
+    "size": [
+      57,
+      31
+    ],
+    "anchor": [
+      28.5,
+      15.5
+    ]
+  },
+  "v3_flame_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      198,
+      814,
+      258,
+      853
+    ],
+    "size": [
+      46,
+      33
+    ],
+    "anchor": [
+      23.0,
+      16.5
+    ]
+  },
+  "v3_flame_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      258,
+      814,
+      319,
+      853
+    ],
+    "size": [
+      47,
+      34
+    ],
+    "anchor": [
+      23.5,
+      17.0
+    ]
+  },
+  "v3_flame_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      319,
+      814,
+      380,
+      853
+    ],
+    "size": [
+      48,
+      33
+    ],
+    "anchor": [
+      24.0,
+      16.5
+    ]
+  },
+  "v3_flame_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      380,
+      814,
+      441,
+      853
+    ],
+    "size": [
+      50,
+      33
+    ],
+    "anchor": [
+      25.0,
+      16.5
+    ]
+  },
+  "v3_flame_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      441,
+      814,
+      502,
+      853
+    ],
+    "size": [
+      44,
+      33
+    ],
+    "anchor": [
+      22.0,
+      16.5
+    ]
+  },
+  "v3_flame_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      502,
+      814,
+      568,
+      853
+    ],
+    "size": [
+      46,
+      31
+    ],
+    "anchor": [
+      23.0,
+      15.5
+    ]
+  },
+  "v3_flame_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      568,
+      814,
+      636,
+      853
+    ],
+    "size": [
+      47,
+      30
+    ],
+    "anchor": [
+      23.5,
+      15.0
+    ]
+  },
+  "v3_flame_10": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      636,
+      814,
+      702,
+      853
+    ],
+    "size": [
+      46,
+      29
+    ],
+    "anchor": [
+      23.0,
+      14.5
+    ]
+  },
+  "v3_cloth_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      717,
+      814,
+      775,
+      853
+    ],
+    "size": [
+      55,
+      18
+    ],
+    "anchor": [
+      27.5,
+      9.0
+    ]
+  },
+  "v3_cloth_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      775,
+      814,
+      835,
+      853
+    ],
+    "size": [
+      48,
+      20
+    ],
+    "anchor": [
+      24.0,
+      10.0
+    ]
+  },
+  "v3_cloth_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1328,
+      814,
+      1389,
+      853
+    ],
+    "size": [
+      61,
+      25
+    ],
+    "anchor": [
+      30.5,
+      12.5
+    ]
+  },
+  "v3_cloth_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1389,
+      814,
+      1448,
+      853
+    ],
+    "size": [
+      42,
+      22
+    ],
+    "anchor": [
+      21.0,
+      11.0
+    ]
+  },
+  "v3_arc_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      14,
+      882,
+      62,
+      927
+    ],
+    "size": [
+      8,
+      5
+    ],
+    "anchor": [
+      4.0,
+      2.5
+    ]
+  },
+  "v3_arc_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      62,
+      882,
+      112,
+      927
+    ],
+    "size": [
+      18,
+      9
+    ],
+    "anchor": [
+      9.0,
+      4.5
+    ]
+  },
+  "v3_arc_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      112,
+      882,
+      166,
+      927
+    ],
+    "size": [
+      34,
+      22
+    ],
+    "anchor": [
+      17.0,
+      11.0
+    ]
+  },
+  "v3_arc_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      166,
+      882,
+      220,
+      927
+    ],
+    "size": [
+      37,
+      31
+    ],
+    "anchor": [
+      18.5,
+      15.5
+    ]
+  },
+  "v3_arc_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      220,
+      882,
+      275,
+      927
+    ],
+    "size": [
+      55,
+      38
+    ],
+    "anchor": [
+      27.5,
+      19.0
+    ]
+  },
+  "v3_arc_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      275,
+      882,
+      332,
+      927
+    ],
+    "size": [
+      57,
+      41
+    ],
+    "anchor": [
+      28.5,
+      20.5
+    ]
+  },
+  "v3_arc_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      332,
+      882,
+      389,
+      927
+    ],
+    "size": [
+      55,
+      40
+    ],
+    "anchor": [
+      27.5,
+      20.0
+    ]
+  },
+  "v3_arc_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      389,
+      882,
+      448,
+      927
+    ],
+    "size": [
+      46,
+      40
+    ],
+    "anchor": [
+      23.0,
+      20.0
+    ]
+  },
+  "v3_arc_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      570,
+      882,
+      631,
+      927
+    ],
+    "size": [
+      56,
+      41
+    ],
+    "anchor": [
+      28.0,
+      20.5
+    ]
+  },
+  "v3_arc_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      631,
+      882,
+      691,
+      927
+    ],
+    "size": [
+      54,
+      39
+    ],
+    "anchor": [
+      27.0,
+      19.5
+    ]
+  },
+  "v3_spark_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      713,
+      957,
+      766,
+      1000
+    ],
+    "size": [
+      18,
+      19
+    ],
+    "anchor": [
+      9.0,
+      9.5
+    ]
+  },
+  "v3_spark_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      766,
+      957,
+      819,
+      1000
+    ],
+    "size": [
+      32,
+      29
+    ],
+    "anchor": [
+      16.0,
+      14.5
+    ]
+  },
+  "v3_spark_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      819,
+      957,
+      877,
+      1000
+    ],
+    "size": [
+      37,
+      33
+    ],
+    "anchor": [
+      18.5,
+      16.5
+    ]
+  },
+  "v3_spark_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      877,
+      957,
+      938,
+      1000
+    ],
+    "size": [
+      43,
+      37
+    ],
+    "anchor": [
+      21.5,
+      18.5
+    ]
+  },
+  "v3_spark_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      938,
+      957,
+      999,
+      1000
+    ],
+    "size": [
+      41,
+      37
+    ],
+    "anchor": [
+      20.5,
+      18.5
+    ]
+  },
+  "v3_spark_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      999,
+      957,
+      1060,
+      1000
+    ],
+    "size": [
+      40,
+      36
+    ],
+    "anchor": [
+      20.0,
+      18.0
+    ]
+  },
+  "v3_spark_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1060,
+      957,
+      1120,
+      1000
+    ],
+    "size": [
+      40,
+      37
+    ],
+    "anchor": [
+      20.0,
+      18.5
+    ]
+  },
+  "v3_spark_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1120,
+      957,
+      1177,
+      1000
+    ],
+    "size": [
+      35,
+      36
+    ],
+    "anchor": [
+      17.5,
+      18.0
+    ]
+  },
+  "v3_spark_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1177,
+      957,
+      1236,
+      1000
+    ],
+    "size": [
+      59,
+      34
+    ],
+    "anchor": [
+      29.5,
+      17.0
+    ]
+  },
+  "v3_spark_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1236,
+      957,
+      1297,
+      1000
+    ],
+    "size": [
+      60,
+      30
+    ],
+    "anchor": [
+      30.0,
+      15.0
+    ]
+  },
+  "v3_spark_10": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1297,
+      957,
+      1357,
+      1000
+    ],
+    "size": [
+      56,
+      27
+    ],
+    "anchor": [
+      28.0,
+      13.5
+    ]
+  },
+  "v3_spark_11": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1357,
+      957,
+      1416,
+      1000
+    ],
+    "size": [
+      46,
+      21
+    ],
+    "anchor": [
+      23.0,
+      10.5
+    ]
+  },
+  "v3_chargefx_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      13,
+      960,
+      71,
+      1003
+    ],
+    "size": [
+      27,
+      12
+    ],
+    "anchor": [
+      13.5,
+      6.0
+    ]
+  },
+  "v3_chargefx_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      71,
+      960,
+      127,
+      1003
+    ],
+    "size": [
+      26,
+      19
+    ],
+    "anchor": [
+      13.0,
+      9.5
+    ]
+  },
+  "v3_chargefx_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      127,
+      960,
+      183,
+      1003
+    ],
+    "size": [
+      33,
+      19
+    ],
+    "anchor": [
+      16.5,
+      9.5
+    ]
+  },
+  "v3_chargefx_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      183,
+      960,
+      242,
+      1003
+    ],
+    "size": [
+      36,
+      25
+    ],
+    "anchor": [
+      18.0,
+      12.5
+    ]
+  },
+  "v3_chargefx_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      242,
+      960,
+      301,
+      1003
+    ],
+    "size": [
+      40,
+      29
+    ],
+    "anchor": [
+      20.0,
+      14.5
+    ]
+  },
+  "v3_chargefx_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      301,
+      960,
+      364,
+      1003
+    ],
+    "size": [
+      45,
+      29
+    ],
+    "anchor": [
+      22.5,
+      14.5
+    ]
+  },
+  "v3_chargefx_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      364,
+      960,
+      429,
+      1003
+    ],
+    "size": [
+      49,
+      30
+    ],
+    "anchor": [
+      24.5,
+      15.0
+    ]
+  },
+  "v3_chargefx_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      429,
+      960,
+      494,
+      1003
+    ],
+    "size": [
+      53,
+      32
+    ],
+    "anchor": [
+      26.5,
+      16.0
+    ]
+  },
+  "v3_chargefx_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      558,
+      960,
+      620,
+      1003
+    ],
+    "size": [
+      62,
+      31
+    ],
+    "anchor": [
+      31.0,
+      15.5
+    ]
+  },
+  "v3_chargefx_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      620,
+      960,
+      681,
+      1003
+    ],
+    "size": [
+      61,
+      31
+    ],
+    "anchor": [
+      30.5,
+      15.5
+    ]
+  },
+  "v3_emberfx_00": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      710,
+      885,
+      764,
+      929
+    ],
+    "size": [
+      6,
+      6
+    ],
+    "anchor": [
+      3.0,
+      3.0
+    ]
+  },
+  "v3_emberfx_01": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      764,
+      885,
+      819,
+      929
+    ],
+    "size": [
+      12,
+      15
+    ],
+    "anchor": [
+      6.0,
+      7.5
+    ]
+  },
+  "v3_emberfx_02": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      819,
+      885,
+      875,
+      929
+    ],
+    "size": [
+      14,
+      19
+    ],
+    "anchor": [
+      7.0,
+      9.5
+    ]
+  },
+  "v3_emberfx_03": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      875,
+      885,
+      932,
+      929
+    ],
+    "size": [
+      22,
+      19
+    ],
+    "anchor": [
+      11.0,
+      9.5
+    ]
+  },
+  "v3_emberfx_04": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      932,
+      885,
+      989,
+      929
+    ],
+    "size": [
+      26,
+      20
+    ],
+    "anchor": [
+      13.0,
+      10.0
+    ]
+  },
+  "v3_emberfx_05": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      989,
+      885,
+      1045,
+      929
+    ],
+    "size": [
+      29,
+      24
+    ],
+    "anchor": [
+      14.5,
+      12.0
+    ]
+  },
+  "v3_emberfx_06": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1045,
+      885,
+      1102,
+      929
+    ],
+    "size": [
+      30,
+      25
+    ],
+    "anchor": [
+      15.0,
+      12.5
+    ]
+  },
+  "v3_emberfx_07": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1102,
+      885,
+      1160,
+      929
+    ],
+    "size": [
+      33,
+      28
+    ],
+    "anchor": [
+      16.5,
+      14.0
+    ]
+  },
+  "v3_emberfx_08": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1160,
+      885,
+      1216,
+      929
+    ],
+    "size": [
+      34,
+      25
+    ],
+    "anchor": [
+      17.0,
+      12.5
+    ]
+  },
+  "v3_emberfx_09": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1216,
+      885,
+      1274,
+      929
+    ],
+    "size": [
+      31,
+      32
+    ],
+    "anchor": [
+      15.5,
+      16.0
+    ]
+  },
+  "v3_emberfx_10": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1274,
+      885,
+      1333,
+      929
+    ],
+    "size": [
+      33,
+      31
+    ],
+    "anchor": [
+      16.5,
+      15.5
+    ]
+  },
+  "v3_emberfx_11": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1333,
+      885,
+      1390,
+      929
+    ],
+    "size": [
+      26,
+      23
+    ],
+    "anchor": [
+      13.0,
+      11.5
+    ]
+  },
+  "v3_emberfx_12": {
+    "source": "atlas_de_sprites_pixel_art_de_ignis.png",
+    "crop": [
+      1390,
+      885,
+      1445,
+      929
+    ],
+    "size": [
+      31,
+      22
+    ],
+    "anchor": [
+      15.5,
+      11.0
+    ]
   }
 }

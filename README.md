@@ -1,38 +1,19 @@
-# PRIMORDIA — The Last Embers · alfa 0.2
+# PRIMORDIA — The Last Embers | demo 0.4: La Convergencia
 
-Prueba artística jugable, independiente de AETHERRA. No es una campaña completa.
+Demo independiente de la última región, reemplaza la prueba de Umbral de Ceniza de v0.3. Conserva el motor Canvas 2D, los recursos y las preferencias. No es la campaña completa.
 
-## Publicar en GitHub Pages
-1. Crea un repositorio nuevo público `primordia-the-last-embers`, sin README inicial.
-2. Descomprime el ZIP y sube todos los archivos de esta carpeta **directamente a la raíz**. No subas el ZIP como único archivo. `art.js` incluye las imágenes, por lo que no requiere carpetas de recursos ni descargas externas.
-3. Confirma los cambios; Settings > Pages > Deploy from a branch > main > /(root) > Save.
-4. Abre la URL que GitHub Pages muestra cuando finalice el despliegue. En Android, gira a horizontal.
+## Publicación
+Descomprime el ZIP. Sube **los 10 archivos de la raíz** al repositorio `primordia-the-last-embers` (incluye `realm-art.js`, nuevo e indispensable). Confirma cambios. GitHub Pages: main / raíz. No subas el ZIP. Abre el enlace de Pages al completarse la publicación. Si el navegador conserva una versión anterior, recarga o abre una pestaña privada. El service worker usa caché v04; el primer acceso requiere conexión. No necesita servidores ni dependencias externas.
 
-## Jugabilidad
-Una escena (Umbral de Ceniza), plataformas con alturas distintas, tres criaturas (salamandra, brasa, polilla), un guardián, reliquia que habilita doble salto, monedas, barra de progreso, salud y esencia, habilidad especial al 100%. El guardián aparece después de recuperar la reliquia y vencer a las tres criaturas. El progreso de la escena se reinicia al reintentar; monedas, finalización y ajustes se guardan localmente cuando el navegador lo permite.
-- Móvil: joystick izquierdo, derecho para apuntar, salto, impulso, ataque, especial, pausa. Ajustes incluye apuntado asistido, lanzamiento automático, tamaño, opacidad y edición de posición del HUD.
-- PC: A/D o flechas para movimiento, espacio para saltar, F para lanzar energía, Shift izquierdo para impulso, Q para especial y Esc para ajustes.
-- Música ambiente y sonidos sintetizados; no son grabaciones orquestales.
-- La opción de efectos permite desactivar resplandores adicionales.
+## Modos
+- **Entrar a La Convergencia**: Ignis empieza al nivel 100, con 420 puntos de salud, doble salto, impulso, tres restauraciones y seis esencias. NULL está presente desde el comienzo y utiliza habilidades mientras está protegido por el sello. Cada reino genera las 27 entradas de su catálogo; son seis oleadas de al menos 100 segundos cada una. Para abrir el sello debes derrotar a todas las criaturas de cada oleada y sobrevivir hasta completar su duración. El jefe final se vuelve vulnerable tras los seis sellos. Una victoria en el modo completo no puede ocurrir antes de 600 segundos activos, sin contar el tiempo adicional de NULL. Una derrota puede ocurrir antes; las pausas no cuentan.
+- **Ensayo directo: NULL**: comienza con el sello abierto y permite evaluar las cinco fases sin pasar por las oleadas. Es un modo de práctica, no una victoria de campaña.
 
-## Arte y procedencia
-`art.js` contiene recortes de las imágenes originales: Ignis (10 poses de referencia extraídas), salamandra (5 poses de movimiento y 4 de ataque), brasa, polilla y guardián recortados del bestiario, ilustración del puente y textura de plataforma extraídas de la escena aprobada. Se han eliminado fondos en los sprites mediante máscaras automáticas; el fondo del puente se retocó para retirar la interfaz y el personaje incrustados. Hay imperfecciones de recorte y retoque. El archivo `art-manifest.json` documenta los nombres de origen y rectángulos de recorte. El archivo de recursos conserva 11 láminas de referencia en WebP (10 adjuntas y una lámina colectiva previa). No son todos sprites listos para animación. Mykor aún no tiene lámina individual de 27 criaturas aquí. La versión jugable no incluye a los cinco antagonistas ni a NULL.
+## Controles
+Móvil horizontal: joystick izquierdo para moverse, derecho para orientar los ataques, SALTO, IMPULSO, ATAQUE (mantener para repetir), botón solar para la habilidad especial, ✦ FUEGO para cambiar esencia, ✚ para curación limitada. Ajustes: apuntado asistido, ataque automático, calidad de render, tamaño y posición de los seis controles principales y reducción de destellos. PC: A/D o flechas, espacio, F mantener ataque, Shift izquierdo impulso, Q habilidad, E cambiar esencia, H restaurar, Esc pausa. El apuntado asistido ayuda a dirigir los ataques hacia el jefe; se activa en ajustes.
 
-## Plan de producción
-1. Usar las láminas aprobadas como canon visual. Crear sprites transparentes individuales de alta resolución, poses consistentes, puntos de anclaje, efectos en capas y atlas por reino.
-2. Separar colisiones de arte. Fondos ilustrados multicapa, plataformas orgánicas, cámaras y mapas de habitaciones diseñados individualmente.
-3. Implementar animaciones con tiempos y eventos sincronizados (anticipación, acción, recuperación, defensa, movimiento, sonidos), sin contabilizar duplicados como fotogramas originales.
-4. Expandir el bestiario con fichas por criatura: hábitat, movimiento, habilidades, señales previas, defensas, resistencias, botín y efectos. 27 diseños por reino es una meta de producción inicial.
-5. Progresión: Ignis como héroe único, cinco antagonistas elementales y NULL como jefe final. Reliquias y poderes desbloquean rutas. Campaña de 40 regiones + Convergencia como objetivo, no incluida en esta alfa.
-6. Motor futuro: migrar render a WebGL 2 si las pruebas de rendimiento lo justifican; usar atlas, carga por región, pools y resolución dinámica. Esta alfa utiliza Canvas 2D, con simulación a paso fijo 120 Hz y render programado según requestAnimationFrame, límites seleccionables 30/60/90/120/144. No implica alcanzar 120 FPS. Validar rendimiento y controles multitáctiles en Android real antes de aumentar contenido.
+## Mecánicas
+162 entradas extraídas de las láminas originales de los seis reinos (Mykor de la lámina conjunta). Arquetipos de desplazamiento, ataques y defensas variados con parámetros por entrada; no son 162 IA completamente independientes ni 162 paquetes de animación originales. Las animaciones de estas criaturas usan deformación por secciones e interpolación de recortes. El combate de Ignis reutiliza los atlas v0.3, incorpora una estela de espada variable, alcance invisible, ventanas de contacto, pausa breve de impacto y empuje. La forma suprema es una representación provisional con los sprites de base y aura elemental, no un atlas completo de la ilustración final. Seis habilidades seleccionables. NULL: 16,500 de salud, cinco fases y ocho patrones de habilidades combinados, anillos, seis elementos y capas articuladas. El arte individual definitivo aprobado de NULL no estaba disponible en los archivos revisados, por lo que esta versión utiliza una composición provisional basada en el Guardián del Eclipse y efectos propios. No es el modelo exacto aprobado ni incluye las 32 habilidades propuestas anteriormente. El escenario usa el puente de v0.3 con ambiente de Convergencia. Las plataformas siguen siendo recursos gráficos reutilizados.
 
-## Validación y límites
-Sintaxis JS verificada. Se ejecutó en Chromium con HTML y scripts cargados directamente, debido a que la navegación HTTP local fue bloqueada por el entorno. Pruebas de menú, movimiento, salto y ajustes. No se ha validado una partida íntegra, FPS en teléfono, caché sin conexión ni publicación real. Los fotogramas existentes son poses extraídas y efectos interpolados, no las miles de ilustraciones previstas. No incluye compras reales, monetización, cuentas ni conexión a servicios de terceros. Nombre provisional, sin comprobación de marca.
-
-## Actualización 0.2 — keyframes y animación articulada
-- 16 poses de carrera de un atlas nuevo, con tamaño y anclaje comunes. 24 muestras de reposo por deformación localizada de llama y tela: no son 24 dibujos originales.
-- Salto, esquive, reacción y ataques conservan las poses originales; aún requieren nuevas secuencias dibujadas para igualar la carrera.
-- Salamandra conserva 5 poses de locomoción y 3 de preparación; polilla, brasa y guardián tienen capas articuladas y curvas de animación. Se mantuvo el escenario.
-- Animación progresiva del HUD, onda de carga, recuperación tras ataques; guardado anterior compatible.
-- No contiene 1000 dibujos por personaje ni nuevos reinos. El guardián de la alfa no es NULL.
-- Los recortes y rig son aproximaciones; no equivalen a un rig de estudio dibujado por capas desde origen.
+## Pruebas y límites
+Sintaxis JavaScript verificada. Chromium: carga de recursos, entrada al juego, movimiento, ataque, especial y renderizado a 1784 × 855. La navegación local fue bloqueada por el entorno, por lo que se inyectaron los archivos directamente en el navegador. Prueba acelerada con daño al jugador desactivado y eliminación controlada de las criaturas: 162 entradas distintas aparecieron; seis oleadas completadas en 600.3 segundos simulados; se comprobaron los cinco estados de NULL y la ejecución de sus ocho patrones. No se completó una partida normal de diez minutos, ni se calibró la dificultad final con jugadores reales, ni se verificaron 90–120 FPS en Android. Los recortes tienen resolución limitada e imperfecciones, particularmente Mykor. No hay 1,000 fotogramas dibujados por personaje. Los objetivos de calidad artística de estudio, campaña completa y rendimiento en dispositivos reales siguen pendientes. Música y SFX sintetizados heredados del motor anterior.

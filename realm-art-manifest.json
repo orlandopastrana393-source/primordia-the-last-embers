@@ -1,0 +1,2186 @@
+{
+  "ignis_01": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      230,
+      31,
+      430,
+      183
+    ],
+    "size": [
+      192,
+      142
+    ]
+  },
+  "ignis_02": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      450,
+      31,
+      648,
+      183
+    ],
+    "size": [
+      167,
+      152
+    ]
+  },
+  "ignis_03": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      668,
+      31,
+      867,
+      183
+    ],
+    "size": [
+      166,
+      134
+    ]
+  },
+  "ignis_04": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      887,
+      31,
+      1086,
+      183
+    ],
+    "size": [
+      153,
+      129
+    ]
+  },
+  "ignis_05": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1106,
+      31,
+      1305,
+      183
+    ],
+    "size": [
+      195,
+      152
+    ]
+  },
+  "ignis_06": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1325,
+      31,
+      1526,
+      183
+    ],
+    "size": [
+      196,
+      147
+    ]
+  },
+  "ignis_07": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      230,
+      251,
+      430,
+      380
+    ],
+    "size": [
+      200,
+      129
+    ]
+  },
+  "ignis_08": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      450,
+      251,
+      648,
+      380
+    ],
+    "size": [
+      191,
+      124
+    ]
+  },
+  "ignis_09": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      668,
+      251,
+      867,
+      380
+    ],
+    "size": [
+      191,
+      129
+    ]
+  },
+  "ignis_10": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      887,
+      251,
+      1086,
+      380
+    ],
+    "size": [
+      194,
+      120
+    ]
+  },
+  "ignis_11": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1106,
+      251,
+      1305,
+      380
+    ],
+    "size": [
+      183,
+      126
+    ]
+  },
+  "ignis_12": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1325,
+      251,
+      1526,
+      380
+    ],
+    "size": [
+      201,
+      129
+    ]
+  },
+  "ignis_13": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      230,
+      448,
+      430,
+      571
+    ],
+    "size": [
+      167,
+      97
+    ]
+  },
+  "ignis_14": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      450,
+      448,
+      648,
+      571
+    ],
+    "size": [
+      198,
+      115
+    ]
+  },
+  "ignis_15": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      668,
+      448,
+      867,
+      571
+    ],
+    "size": [
+      185,
+      98
+    ]
+  },
+  "ignis_16": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      887,
+      448,
+      1086,
+      571
+    ],
+    "size": [
+      197,
+      118
+    ]
+  },
+  "ignis_17": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1106,
+      448,
+      1305,
+      571
+    ],
+    "size": [
+      177,
+      123
+    ]
+  },
+  "ignis_18": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1325,
+      448,
+      1526,
+      571
+    ],
+    "size": [
+      199,
+      122
+    ]
+  },
+  "ignis_19": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      230,
+      639,
+      430,
+      773
+    ],
+    "size": [
+      188,
+      130
+    ]
+  },
+  "ignis_20": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      450,
+      639,
+      648,
+      773
+    ],
+    "size": [
+      174,
+      132
+    ]
+  },
+  "ignis_21": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      668,
+      639,
+      867,
+      773
+    ],
+    "size": [
+      185,
+      124
+    ]
+  },
+  "ignis_22": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      887,
+      639,
+      1086,
+      773
+    ],
+    "size": [
+      170,
+      134
+    ]
+  },
+  "ignis_23": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1106,
+      639,
+      1305,
+      773
+    ],
+    "size": [
+      157,
+      133
+    ]
+  },
+  "ignis_24": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      1325,
+      639,
+      1526,
+      773
+    ],
+    "size": [
+      188,
+      134
+    ]
+  },
+  "ignis_25": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      230,
+      841,
+      430,
+      1012
+    ],
+    "size": [
+      185,
+      171
+    ]
+  },
+  "ignis_26": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      450,
+      841,
+      648,
+      1012
+    ],
+    "size": [
+      172,
+      171
+    ]
+  },
+  "ignis_27": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": [
+      660,
+      840,
+      1105,
+      991
+    ],
+    "size": [
+      386,
+      151
+    ]
+  },
+  "mykor_01": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      963,
+      65,
+      1023,
+      122
+    ],
+    "size": [
+      60,
+      49
+    ]
+  },
+  "mykor_02": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1027,
+      65,
+      1087,
+      122
+    ],
+    "size": [
+      60,
+      50
+    ]
+  },
+  "mykor_03": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1095,
+      65,
+      1155,
+      122
+    ],
+    "size": [
+      60,
+      52
+    ]
+  },
+  "mykor_04": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1158,
+      65,
+      1218,
+      122
+    ],
+    "size": [
+      60,
+      52
+    ]
+  },
+  "mykor_05": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1216,
+      65,
+      1276,
+      122
+    ],
+    "size": [
+      60,
+      52
+    ]
+  },
+  "mykor_06": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1279,
+      65,
+      1339,
+      122
+    ],
+    "size": [
+      60,
+      53
+    ]
+  },
+  "mykor_07": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1341,
+      65,
+      1401,
+      122
+    ],
+    "size": [
+      60,
+      52
+    ]
+  },
+  "mykor_08": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1401,
+      65,
+      1461,
+      122
+    ],
+    "size": [
+      60,
+      45
+    ]
+  },
+  "mykor_09": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1468,
+      65,
+      1528,
+      122
+    ],
+    "size": [
+      60,
+      50
+    ]
+  },
+  "mykor_10": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      963,
+      148,
+      1023,
+      200
+    ],
+    "size": [
+      52,
+      49
+    ]
+  },
+  "mykor_11": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1027,
+      148,
+      1087,
+      200
+    ],
+    "size": [
+      60,
+      33
+    ]
+  },
+  "mykor_12": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1095,
+      148,
+      1155,
+      200
+    ],
+    "size": [
+      47,
+      22
+    ]
+  },
+  "mykor_13": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1158,
+      148,
+      1218,
+      200
+    ],
+    "size": [
+      44,
+      42
+    ]
+  },
+  "mykor_14": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1216,
+      148,
+      1276,
+      200
+    ],
+    "size": [
+      46,
+      42
+    ]
+  },
+  "mykor_15": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1279,
+      148,
+      1339,
+      200
+    ],
+    "size": [
+      48,
+      37
+    ]
+  },
+  "mykor_16": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1341,
+      148,
+      1401,
+      200
+    ],
+    "size": [
+      58,
+      31
+    ]
+  },
+  "mykor_17": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1401,
+      148,
+      1461,
+      200
+    ],
+    "size": [
+      47,
+      39
+    ]
+  },
+  "mykor_18": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1468,
+      148,
+      1528,
+      200
+    ],
+    "size": [
+      54,
+      37
+    ]
+  },
+  "mykor_19": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      963,
+      225,
+      1023,
+      281
+    ],
+    "size": [
+      56,
+      32
+    ]
+  },
+  "mykor_20": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1027,
+      225,
+      1087,
+      281
+    ],
+    "size": [
+      50,
+      45
+    ]
+  },
+  "mykor_21": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1095,
+      225,
+      1155,
+      281
+    ],
+    "size": [
+      49,
+      35
+    ]
+  },
+  "mykor_22": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1158,
+      225,
+      1218,
+      281
+    ],
+    "size": [
+      54,
+      41
+    ]
+  },
+  "mykor_23": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1216,
+      225,
+      1276,
+      281
+    ],
+    "size": [
+      43,
+      45
+    ]
+  },
+  "mykor_24": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1279,
+      225,
+      1339,
+      281
+    ],
+    "size": [
+      48,
+      39
+    ]
+  },
+  "mykor_25": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1341,
+      225,
+      1401,
+      281
+    ],
+    "size": [
+      57,
+      55
+    ]
+  },
+  "mykor_26": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1401,
+      225,
+      1461,
+      281
+    ],
+    "size": [
+      50,
+      47
+    ]
+  },
+  "mykor_27": {
+    "source": "a_huge_highly_detailed_game_concept_bestiary_ros.png",
+    "crop": [
+      1468,
+      225,
+      1528,
+      281
+    ],
+    "size": [
+      58,
+      45
+    ]
+  },
+  "kael_01": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      23,
+      103,
+      247,
+      235
+    ],
+    "size": [
+      224,
+      132
+    ]
+  },
+  "kael_02": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      280,
+      103,
+      503,
+      235
+    ],
+    "size": [
+      223,
+      132
+    ]
+  },
+  "kael_03": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      536,
+      103,
+      760,
+      235
+    ],
+    "size": [
+      222,
+      127
+    ]
+  },
+  "kael_04": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      793,
+      103,
+      1015,
+      235
+    ],
+    "size": [
+      212,
+      132
+    ]
+  },
+  "kael_05": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1048,
+      103,
+      1272,
+      235
+    ],
+    "size": [
+      217,
+      131
+    ]
+  },
+  "kael_06": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1305,
+      103,
+      1526,
+      235
+    ],
+    "size": [
+      205,
+      129
+    ]
+  },
+  "kael_07": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      23,
+      278,
+      247,
+      406
+    ],
+    "size": [
+      213,
+      128
+    ]
+  },
+  "kael_08": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      280,
+      278,
+      503,
+      406
+    ],
+    "size": [
+      202,
+      128
+    ]
+  },
+  "kael_09": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      536,
+      278,
+      760,
+      406
+    ],
+    "size": [
+      206,
+      128
+    ]
+  },
+  "kael_10": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      793,
+      278,
+      1015,
+      406
+    ],
+    "size": [
+      184,
+      124
+    ]
+  },
+  "kael_11": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1048,
+      278,
+      1272,
+      406
+    ],
+    "size": [
+      197,
+      128
+    ]
+  },
+  "kael_12": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1305,
+      278,
+      1526,
+      406
+    ],
+    "size": [
+      214,
+      128
+    ]
+  },
+  "kael_13": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      23,
+      449,
+      247,
+      581
+    ],
+    "size": [
+      203,
+      122
+    ]
+  },
+  "kael_14": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      280,
+      449,
+      503,
+      581
+    ],
+    "size": [
+      195,
+      132
+    ]
+  },
+  "kael_15": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      536,
+      449,
+      760,
+      581
+    ],
+    "size": [
+      219,
+      132
+    ]
+  },
+  "kael_16": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      793,
+      449,
+      1015,
+      581
+    ],
+    "size": [
+      198,
+      132
+    ]
+  },
+  "kael_17": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1048,
+      449,
+      1272,
+      581
+    ],
+    "size": [
+      208,
+      132
+    ]
+  },
+  "kael_18": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1305,
+      449,
+      1526,
+      581
+    ],
+    "size": [
+      196,
+      132
+    ]
+  },
+  "kael_19": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      23,
+      624,
+      247,
+      757
+    ],
+    "size": [
+      224,
+      133
+    ]
+  },
+  "kael_20": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      280,
+      624,
+      503,
+      757
+    ],
+    "size": [
+      221,
+      133
+    ]
+  },
+  "kael_21": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      536,
+      624,
+      760,
+      757
+    ],
+    "size": [
+      219,
+      133
+    ]
+  },
+  "kael_22": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      793,
+      624,
+      1015,
+      757
+    ],
+    "size": [
+      186,
+      133
+    ]
+  },
+  "kael_23": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1048,
+      624,
+      1272,
+      757
+    ],
+    "size": [
+      199,
+      115
+    ]
+  },
+  "kael_24": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      1305,
+      624,
+      1526,
+      757
+    ],
+    "size": [
+      214,
+      133
+    ]
+  },
+  "kael_25": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      10,
+      800,
+      247,
+      1012
+    ],
+    "size": [
+      236,
+      204
+    ]
+  },
+  "kael_26": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      267,
+      800,
+      503,
+      1012
+    ],
+    "size": [
+      221,
+      205
+    ]
+  },
+  "kael_27": {
+    "source": "a_highly_detailed_polished_concept_art_style_best.png",
+    "crop": [
+      620,
+      804,
+      916,
+      1006
+    ],
+    "size": [
+      296,
+      200
+    ]
+  },
+  "abyss_01": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      10,
+      101,
+      220,
+      273
+    ],
+    "size": [
+      184,
+      172
+    ]
+  },
+  "abyss_02": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      240,
+      101,
+      427,
+      273
+    ],
+    "size": [
+      178,
+      172
+    ]
+  },
+  "abyss_03": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      447,
+      101,
+      644,
+      273
+    ],
+    "size": [
+      193,
+      165
+    ]
+  },
+  "abyss_04": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      664,
+      101,
+      864,
+      273
+    ],
+    "size": [
+      190,
+      169
+    ]
+  },
+  "abyss_05": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      884,
+      101,
+      1085,
+      273
+    ],
+    "size": [
+      199,
+      170
+    ]
+  },
+  "abyss_06": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1105,
+      101,
+      1308,
+      273
+    ],
+    "size": [
+      199,
+      137
+    ]
+  },
+  "abyss_07": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1328,
+      101,
+      1526,
+      273
+    ],
+    "size": [
+      198,
+      172
+    ]
+  },
+  "abyss_08": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      10,
+      316,
+      220,
+      492
+    ],
+    "size": [
+      155,
+      170
+    ]
+  },
+  "abyss_09": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      240,
+      316,
+      427,
+      492
+    ],
+    "size": [
+      187,
+      154
+    ]
+  },
+  "abyss_10": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      447,
+      316,
+      644,
+      492
+    ],
+    "size": [
+      191,
+      176
+    ]
+  },
+  "abyss_11": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      664,
+      316,
+      864,
+      492
+    ],
+    "size": [
+      194,
+      152
+    ]
+  },
+  "abyss_12": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      884,
+      316,
+      1085,
+      492
+    ],
+    "size": [
+      191,
+      164
+    ]
+  },
+  "abyss_13": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1105,
+      316,
+      1308,
+      492
+    ],
+    "size": [
+      187,
+      166
+    ]
+  },
+  "abyss_14": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1328,
+      316,
+      1526,
+      492
+    ],
+    "size": [
+      198,
+      174
+    ]
+  },
+  "abyss_15": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      10,
+      535,
+      220,
+      706
+    ],
+    "size": [
+      203,
+      157
+    ]
+  },
+  "abyss_16": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      240,
+      535,
+      427,
+      706
+    ],
+    "size": [
+      166,
+      157
+    ]
+  },
+  "abyss_17": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      447,
+      535,
+      644,
+      706
+    ],
+    "size": [
+      160,
+      163
+    ]
+  },
+  "abyss_18": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      664,
+      535,
+      864,
+      706
+    ],
+    "size": [
+      199,
+      158
+    ]
+  },
+  "abyss_19": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      884,
+      535,
+      1085,
+      706
+    ],
+    "size": [
+      191,
+      171
+    ]
+  },
+  "abyss_20": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1105,
+      535,
+      1308,
+      706
+    ],
+    "size": [
+      190,
+      161
+    ]
+  },
+  "abyss_21": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1328,
+      535,
+      1526,
+      706
+    ],
+    "size": [
+      198,
+      171
+    ]
+  },
+  "abyss_22": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      8,
+      750,
+      200,
+      1000
+    ],
+    "size": [
+      172,
+      238
+    ]
+  },
+  "abyss_23": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      213,
+      750,
+      405,
+      1000
+    ],
+    "size": [
+      170,
+      188
+    ]
+  },
+  "abyss_24": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      418,
+      750,
+      610,
+      1000
+    ],
+    "size": [
+      192,
+      223
+    ]
+  },
+  "abyss_25": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      623,
+      750,
+      815,
+      1000
+    ],
+    "size": [
+      192,
+      234
+    ]
+  },
+  "abyss_26": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      828,
+      750,
+      1020,
+      1000
+    ],
+    "size": [
+      191,
+      232
+    ]
+  },
+  "abyss_27": {
+    "source": "a_highly_detailed_illustrated_concept_art_compendi.png",
+    "crop": [
+      1029,
+      755,
+      1524,
+      1009
+    ],
+    "size": [
+      495,
+      254
+    ]
+  },
+  "veyr_01": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      10,
+      101,
+      201,
+      283
+    ],
+    "size": [
+      186,
+      178
+    ]
+  },
+  "veyr_02": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      241,
+      101,
+      402,
+      283
+    ],
+    "size": [
+      161,
+      180
+    ]
+  },
+  "veyr_03": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      442,
+      101,
+      624,
+      283
+    ],
+    "size": [
+      170,
+      182
+    ]
+  },
+  "veyr_04": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      664,
+      101,
+      844,
+      283
+    ],
+    "size": [
+      176,
+      181
+    ]
+  },
+  "veyr_05": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      884,
+      101,
+      1064,
+      283
+    ],
+    "size": [
+      175,
+      182
+    ]
+  },
+  "veyr_06": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1104,
+      101,
+      1285,
+      283
+    ],
+    "size": [
+      146,
+      179
+    ]
+  },
+  "veyr_07": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1325,
+      101,
+      1506,
+      283
+    ],
+    "size": [
+      167,
+      182
+    ]
+  },
+  "veyr_08": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      10,
+      326,
+      201,
+      504
+    ],
+    "size": [
+      191,
+      178
+    ]
+  },
+  "veyr_09": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      241,
+      326,
+      402,
+      504
+    ],
+    "size": [
+      154,
+      164
+    ]
+  },
+  "veyr_10": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      442,
+      326,
+      624,
+      504
+    ],
+    "size": [
+      156,
+      173
+    ]
+  },
+  "veyr_11": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      664,
+      326,
+      844,
+      504
+    ],
+    "size": [
+      180,
+      174
+    ]
+  },
+  "veyr_12": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      884,
+      326,
+      1064,
+      504
+    ],
+    "size": [
+      173,
+      178
+    ]
+  },
+  "veyr_13": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1104,
+      326,
+      1285,
+      504
+    ],
+    "size": [
+      165,
+      141
+    ]
+  },
+  "veyr_14": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1325,
+      326,
+      1506,
+      504
+    ],
+    "size": [
+      164,
+      166
+    ]
+  },
+  "veyr_15": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      10,
+      547,
+      201,
+      726
+    ],
+    "size": [
+      169,
+      179
+    ]
+  },
+  "veyr_16": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      241,
+      547,
+      402,
+      726
+    ],
+    "size": [
+      154,
+      179
+    ]
+  },
+  "veyr_17": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      442,
+      547,
+      624,
+      726
+    ],
+    "size": [
+      176,
+      167
+    ]
+  },
+  "veyr_18": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      664,
+      547,
+      844,
+      726
+    ],
+    "size": [
+      150,
+      149
+    ]
+  },
+  "veyr_19": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      884,
+      547,
+      1064,
+      726
+    ],
+    "size": [
+      156,
+      165
+    ]
+  },
+  "veyr_20": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1104,
+      547,
+      1285,
+      726
+    ],
+    "size": [
+      163,
+      176
+    ]
+  },
+  "veyr_21": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1325,
+      547,
+      1506,
+      726
+    ],
+    "size": [
+      181,
+      168
+    ]
+  },
+  "veyr_22": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      10,
+      769,
+      201,
+      1012
+    ],
+    "size": [
+      191,
+      234
+    ]
+  },
+  "veyr_23": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      241,
+      769,
+      402,
+      1012
+    ],
+    "size": [
+      161,
+      234
+    ]
+  },
+  "veyr_24": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      442,
+      769,
+      624,
+      1012
+    ],
+    "size": [
+      182,
+      234
+    ]
+  },
+  "veyr_25": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      664,
+      769,
+      844,
+      1012
+    ],
+    "size": [
+      180,
+      234
+    ]
+  },
+  "veyr_26": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      884,
+      769,
+      1064,
+      1012
+    ],
+    "size": [
+      180,
+      229
+    ]
+  },
+  "veyr_27": {
+    "source": "a_detailed_illustrated_character_sheet_bestiary.png",
+    "crop": [
+      1095,
+      771,
+      1523,
+      1003
+    ],
+    "size": [
+      421,
+      232
+    ]
+  },
+  "nox_01": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      10,
+      126,
+      262,
+      240
+    ],
+    "size": [
+      226,
+      114
+    ]
+  },
+  "nox_02": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      282,
+      126,
+      520,
+      240
+    ],
+    "size": [
+      205,
+      114
+    ]
+  },
+  "nox_03": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      540,
+      126,
+      770,
+      240
+    ],
+    "size": [
+      210,
+      114
+    ]
+  },
+  "nox_04": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      790,
+      126,
+      1025,
+      240
+    ],
+    "size": [
+      203,
+      114
+    ]
+  },
+  "nox_05": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1045,
+      126,
+      1280,
+      240
+    ],
+    "size": [
+      219,
+      114
+    ]
+  },
+  "nox_06": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1300,
+      126,
+      1526,
+      240
+    ],
+    "size": [
+      204,
+      104
+    ]
+  },
+  "nox_07": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      10,
+      298,
+      262,
+      409
+    ],
+    "size": [
+      191,
+      111
+    ]
+  },
+  "nox_08": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      282,
+      298,
+      520,
+      409
+    ],
+    "size": [
+      192,
+      111
+    ]
+  },
+  "nox_09": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      540,
+      298,
+      770,
+      409
+    ],
+    "size": [
+      213,
+      111
+    ]
+  },
+  "nox_10": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      790,
+      298,
+      1025,
+      409
+    ],
+    "size": [
+      235,
+      111
+    ]
+  },
+  "nox_11": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1045,
+      298,
+      1280,
+      409
+    ],
+    "size": [
+      204,
+      109
+    ]
+  },
+  "nox_12": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1300,
+      298,
+      1526,
+      409
+    ],
+    "size": [
+      198,
+      94
+    ]
+  },
+  "nox_13": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      10,
+      467,
+      262,
+      579
+    ],
+    "size": [
+      229,
+      112
+    ]
+  },
+  "nox_14": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      282,
+      467,
+      520,
+      579
+    ],
+    "size": [
+      211,
+      109
+    ]
+  },
+  "nox_15": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      540,
+      467,
+      770,
+      579
+    ],
+    "size": [
+      215,
+      108
+    ]
+  },
+  "nox_16": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      790,
+      467,
+      1025,
+      579
+    ],
+    "size": [
+      234,
+      107
+    ]
+  },
+  "nox_17": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1045,
+      467,
+      1280,
+      579
+    ],
+    "size": [
+      179,
+      109
+    ]
+  },
+  "nox_18": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1300,
+      467,
+      1526,
+      579
+    ],
+    "size": [
+      198,
+      110
+    ]
+  },
+  "nox_19": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      10,
+      637,
+      262,
+      749
+    ],
+    "size": [
+      242,
+      104
+    ]
+  },
+  "nox_20": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      282,
+      637,
+      520,
+      749
+    ],
+    "size": [
+      182,
+      98
+    ]
+  },
+  "nox_21": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      540,
+      637,
+      770,
+      749
+    ],
+    "size": [
+      215,
+      99
+    ]
+  },
+  "nox_22": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      790,
+      637,
+      1025,
+      749
+    ],
+    "size": [
+      226,
+      102
+    ]
+  },
+  "nox_23": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1045,
+      637,
+      1280,
+      749
+    ],
+    "size": [
+      183,
+      100
+    ]
+  },
+  "nox_24": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      1300,
+      637,
+      1526,
+      749
+    ],
+    "size": [
+      211,
+      109
+    ]
+  },
+  "nox_25": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      10,
+      807,
+      262,
+      952
+    ],
+    "size": [
+      216,
+      123
+    ]
+  },
+  "nox_26": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      282,
+      807,
+      520,
+      952
+    ],
+    "size": [
+      223,
+      128
+    ]
+  },
+  "nox_27": {
+    "source": "a_highly_detailed_concept_art_bestiary_sheet_in_a.png",
+    "crop": [
+      616,
+      810,
+      1098,
+      954
+    ],
+    "size": [
+      448,
+      144
+    ]
+  },
+  "hero_supreme_ref": {
+    "source": "a_highly_detailed_polished_concept_and_game_sheet.png",
+    "crop": [
+      1310,
+      666,
+      1672,
+      941
+    ],
+    "size": [
+      362,
+      275
+    ]
+  },
+  "arena_ignis": {
+    "source": "a_highly_detailed_polished_concept_and_game_sheet.png",
+    "crop": [
+      401,
+      23,
+      1337,
+      442
+    ],
+    "size": [
+      936,
+      419
+    ]
+  },
+  "arena_kael": {
+    "source": "a_highly_detailed_cinematic_professional_game_co.png",
+    "crop": [
+      401,
+      23,
+      1337,
+      442
+    ],
+    "size": [
+      936,
+      419
+    ]
+  },
+  "arena_abyss": {
+    "source": "a_highly_detailed_professional_concept_art_chara.png",
+    "crop": [
+      401,
+      23,
+      1336,
+      442
+    ],
+    "size": [
+      935,
+      419
+    ]
+  },
+  "arena_veyr": {
+    "source": "a_highly_detailed_polished_game_concept_art_char.png",
+    "crop": [
+      401,
+      23,
+      1337,
+      442
+    ],
+    "size": [
+      936,
+      419
+    ]
+  },
+  "arena_nox": {
+    "source": "a_highly_detailed_cinematic_game_concept_sheet_in.png",
+    "crop": [
+      401,
+      23,
+      1337,
+      442
+    ],
+    "size": [
+      936,
+      419
+    ]
+  }
+}

@@ -4,3 +4,8 @@
 
 /* v0.2: UI animation uses transform and opacity; no rapid full-screen flashes. */
 .bar i{transition:none}.bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#fff4c63d 48%,transparent 70%);background-size:240% 100%;animation:barshine 3s linear infinite;pointer-events:none}@keyframes barshine{from{background-position:200% 0}to{background-position:-40% 0}}#special{isolation:isolate}#special:after{content:"";position:absolute;inset:-5px;border:1px solid #ffd996;border-radius:50%;opacity:0;pointer-events:none}#special.flash:after{animation:chargeWave .7s ease-out 1}@keyframes chargeWave{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.65);opacity:0}}@media(prefers-reduced-motion:reduce){.bar i:after,#special.ready,#special.flash:after{animation:none!important}}
+
+/* Native backing store is managed separately from logical world coordinates. */
+#world{image-rendering:auto;filter:none} .bar i{transition:none} .orb.ready{will-change:box-shadow} @media(prefers-reduced-motion:reduce){.orb.flash,.orb.ready{animation:none!important}}
+
+.extra-control{position:absolute;pointer-events:auto;font:700 10px Arial;letter-spacing:.5px;bottom:5%;padding:10px 12px;background:#20172ce8;border-color:#d1a17d}#element{left:20%}#heal{left:20%;bottom:15%}#bossHUD{top:90px;left:30%;width:40%}.boss i{background:linear-gradient(#e6b5ff,#873bbf,#392154)}@media(max-height:440px){#bossHUD{top:68px}.small{font-size:8px;letter-spacing:.6px}.mission b{font-size:11px}.menubody p{margin:8px 0}.extra-control{padding:7px 9px}}
