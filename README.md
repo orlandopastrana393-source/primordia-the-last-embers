@@ -1,4 +1,4 @@
-# PRIMORDIA — The Last Embers · alfa 0.1
+# PRIMORDIA — The Last Embers · alfa 0.2
 
 Prueba artística jugable, independiente de AETHERRA. No es una campaña completa.
 
@@ -28,3 +28,11 @@ Una escena (Umbral de Ceniza), plataformas con alturas distintas, tres criaturas
 
 ## Validación y límites
 Sintaxis JS verificada. Se ejecutó en Chromium con HTML y scripts cargados directamente, debido a que la navegación HTTP local fue bloqueada por el entorno. Pruebas de menú, movimiento, salto y ajustes. No se ha validado una partida íntegra, FPS en teléfono, caché sin conexión ni publicación real. Los fotogramas existentes son poses extraídas y efectos interpolados, no las miles de ilustraciones previstas. No incluye compras reales, monetización, cuentas ni conexión a servicios de terceros. Nombre provisional, sin comprobación de marca.
+
+## Actualización 0.2 — keyframes y animación articulada
+- 16 poses de carrera de un atlas nuevo, con tamaño y anclaje comunes. 24 muestras de reposo por deformación localizada de llama y tela: no son 24 dibujos originales.
+- Salto, esquive, reacción y ataques conservan las poses originales; aún requieren nuevas secuencias dibujadas para igualar la carrera.
+- Salamandra conserva 5 poses de locomoción y 3 de preparación; polilla, brasa y guardián tienen capas articuladas y curvas de animación. Se mantuvo el escenario.
+- Animación progresiva del HUD, onda de carga, recuperación tras ataques; guardado anterior compatible.
+- No contiene 1000 dibujos por personaje ni nuevos reinos. El guardián de la alfa no es NULL.
+- Los recortes y rig son aproximaciones; no equivalen a un rig de estudio dibujado por capas desde origen.

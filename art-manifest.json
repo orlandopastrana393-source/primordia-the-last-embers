@@ -257,7 +257,8 @@
     "size": [
       203,
       128
-    ]
+    ],
+    "method": "limpieza adicional de fondo"
   },
   "moth": {
     "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
@@ -270,7 +271,8 @@
     "size": [
       203,
       130
-    ]
+    ],
+    "method": "limpieza adicional de fondo"
   },
   "guardian": {
     "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
@@ -411,5 +413,673 @@
       1536,
       1024
     ]
+  },
+  "hero_run_00": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_01": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      384,
+      0,
+      768,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_02": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      768,
+      0,
+      1152,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_03": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      1152,
+      0,
+      1536,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_04": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      256,
+      384,
+      512
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_05": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      384,
+      256,
+      768,
+      512
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_06": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      768,
+      256,
+      1152,
+      512
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_07": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      1152,
+      256,
+      1536,
+      512
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_08": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      512,
+      384,
+      768
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_09": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      384,
+      512,
+      768,
+      768
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_10": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      768,
+      512,
+      1152,
+      768
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_11": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      1152,
+      512,
+      1536,
+      768
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_12": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      768,
+      384,
+      1024
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_13": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      384,
+      768,
+      768,
+      1024
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_14": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      768,
+      768,
+      1152,
+      1024
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_run_15": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      1152,
+      768,
+      1536,
+      1024
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "recorte"
+  },
+  "hero_idle_00": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_01": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_02": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_03": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_04": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_05": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_06": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_07": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_08": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_09": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_10": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_11": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_12": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_13": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_14": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_15": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_16": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_17": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_18": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_19": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_20": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_21": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_22": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "hero_idle_23": {
+    "source": "a_clean_png_sprite_sheet_on_a_transparent_backgrou.png",
+    "crop": [
+      0,
+      0,
+      384,
+      256
+    ],
+    "size": [
+      384,
+      256
+    ],
+    "method": "deformación localizada de llama y tela (24 muestras, no dibujos)"
+  },
+  "moth_left": {
+    "source": "moth",
+    "crop": null,
+    "size": [
+      203,
+      130
+    ],
+    "method": "capa articulada"
+  },
+  "moth_right": {
+    "source": "moth",
+    "crop": null,
+    "size": [
+      203,
+      130
+    ],
+    "method": "capa articulada"
+  },
+  "moth_core": {
+    "source": "moth",
+    "crop": null,
+    "size": [
+      203,
+      130
+    ],
+    "method": "capa articulada"
+  },
+  "ember_core": {
+    "source": "ember",
+    "crop": null,
+    "size": [
+      203,
+      128
+    ],
+    "method": "capa articulada"
+  },
+  "ember_orbit1": {
+    "source": "ember",
+    "crop": null,
+    "size": [
+      203,
+      128
+    ],
+    "method": "capa articulada"
+  },
+  "ember_orbit2": {
+    "source": "ember",
+    "crop": null,
+    "size": [
+      203,
+      128
+    ],
+    "method": "capa articulada"
+  },
+  "guard_left": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
+  },
+  "guard_right": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
+  },
+  "guard_body": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
+  },
+  "guard_legL": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
+  },
+  "guard_legR": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
+  },
+  "guard_inner": {
+    "source": "a_highly_detailed_concept_art_style_bestiary_shee.png",
+    "crop": null,
+    "size": [
+      490,
+      214
+    ],
+    "method": "capa articulada"
   }
 }
