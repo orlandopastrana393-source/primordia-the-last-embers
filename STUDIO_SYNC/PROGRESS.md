@@ -1,0 +1,8 @@
+# LANTO SP STUDIO · Avances comprobados
+
+Rama de trabajo `desarrollo/umbral-de-las-brasas`. La raíz conserva la demo anterior. El nuevo capítulo está en `brasas/`.
+
+- Base `969add1`. Se abrió en Chromium la versión 0.4. Entró a la primera oleada de La Convergencia. Archivo independiente verificado con unzip.
+- `91803c1`. Simulación en pasos de 1/120 s, seis salas, puntos de descanso y combate inicial.
+- `5873dee`. Dibujos fuente, atlas de tres etapas y fuego independiente. Estado de arte provisional.
+- Se inició integración de la directiva de LANTO SP STUDIO. Las ediciones en desarrollo no deben sustituir la versión publicada hasta la revisión de calidad.
