@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80">
+  <defs><linearGradient id="ember" x2="0" y2="1"><stop stop-color="#fff3b2"/><stop offset=".5" stop-color="#ffad40"/><stop offset="1" stop-color="#f24717"/></linearGradient></defs>
+  <path fill="url(#ember)" d="M32 1C40 23 16 26 22 46Q13 41 14 31C-1 58 14 72 29 77C18 61 31 54 33 41C35 52 47 58 35 77C58 69 65 49 48 25Q52 37 43 42C47 22 37 21 32 1Z"/>
+  <path fill="#fff6d2" d="M32 52Q45 67 32 78Q23 69 32 52"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 704 214" role="img" aria-label="Primordia — The Last Embers">
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#ffde9f"/><stop offset=".32" stop-color="#fff7db"/><stop offset=".53" stop-color="#ffeec4"/><stop offset=".8" stop-color="#e3aa67"/><stop offset="1" stop-color="#af6742"/>
+    </linearGradient>
+    <linearGradient id="fade"><stop stop-color="#eab879" stop-opacity="0"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+    <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fff7b6"/><stop offset=".57" stop-color="#ffb23e"/><stop offset="1" stop-color="#ef5319"/></linearGradient>
+    <path id="R" fill-rule="evenodd" d="M0 8H35C67 8 66 44 40 48C55 58 61 82 77 85L75 87C52 86 47 69 33 54L28 50H23V77L33 81V83H0V81L10 77V14L0 10ZM23 13V45H30C51 45 51 13 32 13Z"/>
+    <path id="I" d="M0 8H32V10L22 14V77L32 81V83H0V81L10 77V14L0 10Z"/>
+    <g id="flourish">
+      <path fill="url(#fade)" d="M21 61L265 60L287 57L297 61L286 65L265 62Z"/>
+      <path d="M285 61Q307 59 320 36Q304 53 297 53Z" fill="#ecb575"/>
+      <path d="M247 52L256 49L265 52L256 55Z" fill="#ffcd77"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#efb567" stroke-width=".85">
+    <circle cx="352" cy="104" r="57" opacity=".54"/>
+    <path d="M293 79A64 64 0 0 1 411 79M299 137A64 64 0 0 0 405 137"/>
+    <path d="M352 3L356 33L352 48L348 33ZM352 151L355 164L352 177L349 164Z" fill="#ffc164"/>
+    <path d="M313 66L300 50L319 60M391 66L404 50L385 60M323 46L319 34L327 43M381 46L385 34L377 43"/>
+  </g>
+  <use xlink:href="#flourish"/><use xlink:href="#flourish" transform="translate(704) scale(-1 1)"/>
+  <g fill="url(#metal)" stroke="#ffdc9c" stroke-width=".45" transform="translate(0 58)">
+    <path fill-rule="evenodd" d="M1 1H41C84 1 74 55 33 49L32 46C59 45 59 6 37 6H26V81L35 86V88L20 86L4 91V89L12 81V8L1 3Z"/>
+    <use xlink:href="#R" x="76"/>
+    <use xlink:href="#I" x="153"/>
+    <path d="M196 8H215L248 66L276 8H295V10L286 14L291 77L300 81V83H269V81L277 77L274 28L244 87L211 29L208 77L217 81V83H191V81L201 77L206 16Z"/>
+    <path fill-rule="evenodd" d="M352 -3C415 -3 415 95 352 95S289 -3 352 -3M349 2C309 2 313 90 355 90C395 90 391 2 349 2Z"/>
+    <use xlink:href="#R" x="410"/>
+    <path fill-rule="evenodd" d="M489 8H520C580 8 579 83 521 83H489V81L499 77V14L489 10ZM512 13V77L521 78C560 78 559 13 519 13Z"/>
+    <use xlink:href="#I" x="572"/>
+    <path fill-rule="evenodd" d="M612 81L621 77L656 0L691 80L702 89V91L685 86L666 87V85L676 80L666 56H637L628 77L638 81V83H612ZM640 50H664L652 22Z"/>
+  </g>
+  <path fill="url(#fire)" d="M351 70C357 88 339 95 344 109Q337 107 338 96C326 116 338 130 350 132C340 121 351 113 352 100C355 110 364 117 354 132C371 128 378 112 365 92Q368 105 361 106C364 91 356 87 351 70Z"/>
+  <path fill="#fff8c9" d="M352 111Q362 126 352 132Q346 124 352 111"/>
+  <text x="356" y="202" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="9" fill="#ffda9d">THE LAST EMBERS</text>
+  <path fill="url(#fade)" d="M10 194L142 193L151 190L160 194L151 198L142 195Z"/>
+  <path fill="url(#fade)" transform="translate(704) scale(-1 1)" d="M10 194L142 193L151 190L160 194L151 198L142 195Z"/>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#100d1c">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>PRIMORDIA · The Last Embers — Las campanas sumergidas</title>
+  <link rel="icon" href="art/llama.svg">
+  <link rel="preload" as="image" href="art/vespera.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h2v14H7zm8 0h2v14h-2z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 21h14l1-11-3-5H7L4 10zM9 5V2h6v3M5 10l7 3 7-3M11 12v3h2v-3"/></symbol>
+    <symbol id="i-jump" viewBox="0 0 24 24"><path d="M4 13l8-9 8 9m-12 6 4-5 4 5"/></symbol>
+    <symbol id="i-attack" viewBox="0 0 24 24"><path d="M7 14L17 4l5-2-2 5-10 10M4 12l8 8m-4-4-6 6m0-3 3 3"/></symbol>
+    <symbol id="i-dash" viewBox="0 0 24 24"><path d="M8 5l6 7-10 7m12-14 6 7-10 7M2 9h5m-6 4h6"/></symbol>
+    <symbol id="i-magic" viewBox="0 0 24 24"><path d="M12 1Q11 11 1 12q10 1 11 11 1-10 11-11Q13 11 12 1ZM5 4l2 2m12-2-2 2M5 20l2-2m12 2-2-2"/></symbol>
+    <symbol id="i-heal" viewBox="0 0 24 24"><path d="M8 3h8v3H8zM9 6v4c-8 5-5 12 3 12s11-7 3-12V6M6 15h12"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path fill="#e47227" d="M12 1l7 10-7 12-7-12z"/><path fill="#ffe7a6" d="M12 1l-2 10 2 12 2-12z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></symbol>
+  </defs>
+</svg>
+<main id="app">
+  <canvas id="world" width="800" height="450" aria-label="Véspera, escenario de juego"></canvas>
+  <section id="title">
+    <div id="brand">
+      <h1><img src="art/primordia.svg" alt="Primordia · The Last Embers"></h1>
+      <nav id="choices" aria-label="Menú principal">
+        <button id="continue" hidden>Continuar</button>
+        <button id="new" disabled>Nueva partida</button>
+        <button id="archive">Archivo de los reinos</button>
+        <button id="setup">Ajustes</button>
+        <button id="credits">Créditos</button>
+      </nav>
+      <div id="loading" role="status">Encendiendo la llama…</div>
+    </div>
+    <div class="version">V. 0.5 <i></i> Las campanas sumergidas</div>
+    <div class="utilities">
+      <button id="sound" class="icon" aria-label="Silenciar"><svg><use href="#i-sound"/></svg></button>
+      <button id="full" class="icon" aria-label="Pantalla completa"><svg><use href="#i-full"/></svg></button>
+    </div>
+  </section>
+  <section id="hud" hidden>
+    <div id="vitals">
+      <button id="form" title="Forma solar" aria-label="Forma solar" data-action="form"><img alt="" src="art/llama.svg"></button>
+      <div class="meters">
+        <div id="health" role="meter" aria-label="Vitalidad" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i></div>
+        <div id="mana" role="meter" aria-label="Esencia" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i></div>
+        <div class="stock">
+          <button data-action="heal" aria-label="Restaurar vitalidad"><svg><use href="#i-heal"/></svg><span id="flasks">2</span></button>
+          <svg><use href="#i-gem"/></svg><span id="count">0</span>
+        </div>
+      </div>
+    </div>
+    <div class="utilities">
+      <button id="inventory" class="icon" aria-label="Inventario"><svg><use href="#i-bag"/></svg></button>
+      <button id="pause" class="icon" aria-label="Pausar"><svg><use href="#i-pause"/></svg></button>
+    </div>
+    <div id="location" hidden><small>Véspera</small><b></b></div>
+    <div id="boss" hidden><span></span><div><i></i></div></div>
+    <div id="guide"></div>
+    <button id="prompt" data-action="interact" hidden></button>
+    <div id="notice" role="status" hidden></div>
+    <div id="touch" hidden>
+      <div id="stick" aria-label="Mover"><i></i></div>
+      <button data-action="attack" aria-label="Ataque"><svg><use href="#i-attack"/></svg></button>
+      <button data-action="jump" aria-label="Salto"><svg><use href="#i-jump"/></svg></button>
+      <button data-action="dash" aria-label="Impulso"><svg><use href="#i-dash"/></svg></button>
+      <button data-action="magic" aria-label="Hechizo"><svg><use href="#i-magic"/></svg></button>
+    </div>
+  </section>
+  <section id="veil" hidden>
+    <article id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading">
+      <button id="back" class="icon" aria-label="Cerrar"><svg><use href="#i-close"/></svg></button>
+      <small id="eyebrow"></small><h2 id="heading"></h2>
+      <div id="content"></div>
+    </article>
+  </section>
+  <div id="rotate"><svg><use href="#i-full"/></svg>Gira tu pantalla para jugar en horizontal</div>
+  <noscript>Activa JavaScript para jugar a Primordia.</noscript>
+</main>
+<script type="module" src="src/main.mjs"></script>
+</body>
+</html>
