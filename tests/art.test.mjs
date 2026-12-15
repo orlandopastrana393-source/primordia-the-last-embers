@@ -85,3 +85,20 @@ test('el reloj artístico separa acciones de una sola toma de ciclos continuos',
   assert.equal(clipIndex(heroClips.idle,heroClips.idle.duration),0)
   assert.equal(clipIndex(heroClips.cut,2),heroClips.cut.count-1)
 })
+
+test('los estados avanzados tienen ciclos dibujados y anclas válidas', async()=>{
+  const {build}=await import('../tools/ignis.mjs')
+  const a=build()
+  for(const k of ['slide','crouch','ledge','wall','climb','brake','block','upper','dive','spin','counter','ultimate','transform','interact']) {
+    assert.ok(a[k]?.length>=2,k)
+    for(const f of a[k])assert.ok(f.tip[0]>0 && f.tip[0]<f.width && f.tip[1]>0 && f.tip[1]<f.height,k)
+  }
+})
+test('cada habitante de Véspera tiene poses de contorno distinto',async()=>{
+  assert.ok(existsSync('tools/beasts.mjs'))
+  const {frames}=await import('../tools/beasts.mjs')
+  for(const k of ['salamandra','polilla','ascua','custodio','nara']) {
+    const unique=new Set(frames[k].map(f=>Buffer.from(f.pixels.filter((_,i)=>i%4===3)).toString('base64')))
+    assert.ok(unique.size>=4,k)
+  }
+})

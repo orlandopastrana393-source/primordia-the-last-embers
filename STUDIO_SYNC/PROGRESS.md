@@ -14,3 +14,7 @@ Se verificaron 91803c1, 5873dee y d12d23e. El índice no contenía conflictos. S
 ## Phoenix · Movimiento y composición
 
 Tras 1e502cc se resolvieron los cinco fallos iniciales de movimiento. Se montaron las capas de Véspera, la nave y el campanario en Chromium y se inspeccionaron con un arnés de composición. El capítulo aún necesitaba su bucle principal en este punto.
+
+## Phoenix · Actores
+
+Se generaron 14 secuencias adicionales de Ignis y cinco ciclos de seis dibujos para la fauna y Nara. La inspección del Custodio detectó un guante mal reflejado. Se corrigió la coordenada del brazo izquierdo. Siete pruebas de arte y temporización cubren este bloque.

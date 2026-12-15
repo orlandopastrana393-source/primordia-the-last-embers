@@ -1,4 +1,4 @@
-const art=['vespera','ignis','puente','reliquias','poses','poses1','poses2','vigia','cripta','cima']
+const art=['vespera','ignis','puente','reliquias','poses','poses1','poses2','vigia','beasts','cripta','cima']
 export const files=art.map(key=>'art/'+key+'.png')
 export const images={}
 const loading=new Map()

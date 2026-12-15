@@ -15,7 +15,8 @@ const timing={
   heavy:[.395,false,[0,.05,.10,.135,.18,.235,.31]],
   air:[.285,false,[0,.065,.105,.159,.216]], charge:[.36,true],
   blaze:[.41,false,[0,.055,.115,.182,.28]], cast:[.29,false,[0,.055,.095,.185]],
-  flame:[.55,true],
+  flame:[.55,true],block:[.36,true],upper:[.31],dive:[.36],spin:[.43],counter:[.32],ultimate:[.66],
+  crouch:[.7,true],slide:[.30],ledge:[.48,true],climb:[.24],wall:[.3,true],brake:[.125],interact:[.3],transform:[.4],
 }
 export const heroClips=Object.fromEntries(Object.entries(atlas.clips)
   .map(([key,v])=>[key,sequence(v.length,...timing[key])]))
@@ -30,16 +31,27 @@ function state(p,time) {
   if(p.hp<=0) return ['death',p.death??.58]
   if(p.stun>0) return ['hurt',.19-p.stun]
   if(p.dash>0) return ['dash',.155-p.dash]
+  if(p.slide) return ['slide',.3-p.slide]
+  if(p.climb) return ['climb',.24-p.climb]
+  if(p.ledge) return ['ledge',time]
+  if(p.wall) return ['wall',time]
   if(p.attack) {
     const a=p.attack, clip=heroClips[a.move]
     if(clip) return [a.move,a.t*clip.duration/a.duration]
   }
+  if(p.transform) return ['transform',.4-p.transform]
+  if(p.revert) return ['transform',p.revert*4/3]
+  if(p.block) return ['block',time]
+  if(p.interaction) return ['interact',.3-p.interaction]
   if(p.charging>.24) return ['charge',p.charging-.24]
   if(!p.ground) {
     if(p.airSpin>0) return ['double',.26-p.airSpin]
     if(p.vy<0) return ['rise',(480+p.vy)/1280]
     return ['fall',time]
   }
+  if(p.crouch) return ['crouch',time]
+  if(p.brake) return ['brake',.125-p.brake]
+  if(p.hardLand) return ['land',(.17-p.hardLand)*.63]
   if(p.land>0) return ['land',.108-p.land]
   const speed=Math.abs(p.vx)
   if(speed>16) {
@@ -81,22 +93,31 @@ export function drawHero(ctx,g,time=g.time) {
 
 // Boss drawings face left. Preserve the four separate cells and their
 // proportions, including the extra room for the gauntlets on either side.
-export const beastClips={vigia:{actions:sequence(4,2.4,true)}}
+
+const species=['salamandra','polilla','ascua','custodio','nara']
+export const beastClips=Object.fromEntries(species.map(type=>[type,{actions:sequence(6,1.1,true)}]))
+beastClips.vigia={actions:sequence(4,2.4,true)}
 export function drawBeastPose(ctx,type,key,index,x=0,y=0,face=-1) {
-  if(type!=='vigia') return
   ctx.save()
   ctx.translate(Math.round(x),Math.round(y))
-  if(face>0) ctx.scale(-1,1)
-  ctx.imageSmoothingEnabled=true
-  const cell=images.vigia.width/2
-  ctx.drawImage(images.vigia,index%2*cell,Math.floor(index/2)*cell,cell,cell,-81,-158,162,162)
+  if(type==='vigia'){
+    if(face>0)ctx.scale(-1,1)
+    const cell=images.vigia.width/2
+    ctx.drawImage(images.vigia,index%2*cell,Math.floor(index/2)*cell,cell,cell,-81,-158,162,162)
+  }else{
+    if(face<0)ctx.scale(-1,1)
+    ctx.imageSmoothingEnabled=false
+    ctx.drawImage(images.beasts,index*128,species.indexOf(type)*112,128,112,-64,-105,128,112)
+  }
   ctx.restore()
 }
 
 export function drawEnemy(ctx,e,time=e.t) {
-  const frame=e.rush>0 ? 2 : e.wind>0 ? 1 : e.cd>.9 && e.active ? 3 : 0
+  const active=e.wind>0 || e.rush>0
+  const frame=e.boss ? (e.rush?2:e.wind?1:e.cd>.9 && e.active?3:0)
+    : active ? (e.rush || e.wind<.13?5:4) : Math.floor(time*(e.elite?5:10))%4
   drawBeastPose(ctx,e.type,'actions',frame,e.x,e.y,e.face)
 }
 export function drawNPC(ctx,o,time) {
-  drawBeastPose(ctx,o.id,'idle',0,o.x,o.y,-1)
+  drawBeastPose(ctx,o.id,'actions',Math.floor(time*4)%6,o.x,o.y,1)
 }
