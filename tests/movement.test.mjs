@@ -183,3 +183,26 @@ test('el descenso atraviesa solo el soporte fino actual',()=>{
   run(g,.45,{down:true,jump:true})
   assert.equal(p.y,360)
 })
+
+test('la otra orilla también sujeta al héroe y permite impulsarse en sentido contrario',()=>{
+  const g=new Game(), p=g.hero
+  Object.assign(p,{x:880,y:367,ground:null,vx:-228,vy:100})
+  run(g,.1,{axis:-1})
+  assert.ok(p.ledge)
+  assert.equal(p.face,-1)
+  g.step({jump:true})
+  assert.ok(!p.ledge && p.vx>170 && p.vy<-400)
+  assert.equal(g.events.filter(e=>e.type==='wallJump').length,1)
+})
+
+test('un golpe suelta la cornisa y cancela la escalada',()=>{
+  const g=new Game(), p=g.hero
+  Object.assign(p,{x:928,y:365,ground:null,vx:228,vy:180})
+  run(g,.05,{axis:1})
+  run(g,.05,{up:true})
+  assert.ok(p.climb>0)
+  const x=p.x
+  g.hurt(10,-1)
+  run(g,.08)
+  assert.ok(p.stun && !p.ledge && !p.climb && p.x<x)
+})

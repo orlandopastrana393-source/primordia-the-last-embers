@@ -1,17 +1,16 @@
-const beasts=['lizard_0','lizard_1','lizard_2','lizard_3','lizard_4',
-  'lizard_attack0','lizard_attack1','lizard_attack2','lizard_attack3',
-  'moth_core','moth_left','moth_right','ember_core','ember_orbit1','ember_orbit2',
-  'abyss_27']
 const art=['vespera','ignis','puente','reliquias','poses','poses1','poses2','vigia','cripta','cima']
-export const files = [...art.map(key=>'art/'+key+'.png'), ...beasts.map(key=>'art/bestiario/'+key+'.webp')]
-export const images = {}
-export async function loadAssets() {
-  await Promise.all(files.map(async url=>{
-    const key=url.split('/').pop().split('.')[0]
-    const img=new Image()
-    img.src=url
-    try{await img.decode()}catch{throw new Error('No se pudo cargar '+url)}
-    images[key]=img
+export const files=art.map(key=>'art/'+key+'.png')
+export const images={}
+const loading=new Map()
+export async function loadAssets(keys=art){
+  await Promise.all(keys.map(key=>{
+    if(!loading.has(key)) loading.set(key,(async()=>{
+      const img=new Image()
+      img.src=new URL('../art/'+key+'.png',import.meta.url)
+      try{await img.decode()}catch{loading.delete(key); throw new Error('No se pudo cargar '+key)}
+      images[key]=img
+    })())
+    return loading.get(key)
   }))
 }
 export function surface(w,h,smooth=true) {

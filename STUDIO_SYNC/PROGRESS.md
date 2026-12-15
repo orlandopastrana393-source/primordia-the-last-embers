@@ -10,3 +10,7 @@ Rama de trabajo `desarrollo/umbral-de-las-brasas`. La raíz conserva la demo ant
 ## Phoenix · Recuperación
 
 Se verificaron 91803c1, 5873dee y d12d23e. El índice no contenía conflictos. Se guardan la portada, controles, ilustraciones, selector de poses y las pruebas halladas. Falta el arranque del capítulo en este hito.
+
+## Phoenix · Movimiento y composición
+
+Tras 1e502cc se resolvieron los cinco fallos iniciales de movimiento. Se montaron las capas de Véspera, la nave y el campanario en Chromium y se inspeccionaron con un arnés de composición. El capítulo aún necesitaba su bucle principal en este punto.

@@ -28,6 +28,7 @@ export class Game {
       ground:r.floor.find(f=>x>=f[0] && x<=f[1] && y===f[2]),
       face:x>r.width*.7?-1:1,vx:0,vy:0,extra:false,buffer:0,coyote:0,
       dash:0,cool:0,drop:0,land:0,airSpin:0,stun:0,inv:0,stride:0,
+      crouch:false,slide:0,brake:0,hardLand:0,ledge:null,wall:0,climb:0,
       attack:null,queue:0,charging:0,combo:0,comboTime:0,spellCool:0,
     }
     this.enemies=r.spawns.map((enemy,i)=>spawnEnemy(enemy,id+i)).filter(e=>!s.slain.includes(e.id))
@@ -51,6 +52,9 @@ export class Game {
     p.vx=dir*162
     p.vy=dir?-132:0
     p.charging=p.queue=0
+    p.slide=p.wall=p.climb=0
+    p.ledge=null
+    p.crouch=false
     p.attack=null
     this.emit('hurt',{damage})
     if(!p.hp) {
