@@ -43,3 +43,45 @@ test('el manto y la corona de la forma solar cambian el contorno y no invaden el
   assert.ok(blocks(solar.idle[0])>blocks(base.idle[0])+90)
   for(const frame of base.death) assert.ok(!frame.pixels.slice((OY+3)*frame.width*4).some(v=>v))
 })
+
+test('la selección de dibujos prioriza estados de juego y conserva los apoyos con frecuencia de pantalla variable',async()=>{
+  assert.ok(existsSync('brasas/src/actors.mjs'))
+  const {poseFor}=await import('../brasas/src/actors.mjs')
+  const {Game}=await import('../brasas/src/game.mjs')
+  const g=new Game()
+  const p=g.hero
+  p.respawn=0
+  assert.equal(poseFor(g,0).key,'idle')
+  p.vx=200
+  p.stride=48
+  assert.equal(poseFor(g,0).key,'run')
+  assert.equal(poseFor(g,0).index,4)
+  assert.deepEqual(poseFor(g,1),poseFor(g,1.999))
+  p.attack={move:'cut',duration:.245,t:.125}
+  assert.equal(poseFor(g,4).key,'cut')
+  assert.ok(poseFor(g,4).frame[6]>92)
+  p.dash=.075
+  assert.equal(poseFor(g,4).key,'dash')
+  p.stun=.125
+  assert.equal(poseFor(g,4).key,'hurt')
+  p.hp=0
+  p.death=2
+  assert.equal(poseFor(g,4).key,'death')
+  assert.equal(poseFor(g,4).index,3)
+})
+
+test('el reloj artístico separa acciones de una sola toma de ciclos continuos',async()=>{
+  assert.ok(existsSync('brasas/src/actors.mjs'))
+  const {heroClips,clipIndex}=await import('../brasas/src/actors.mjs')
+  const {atlas}=await import('../brasas/art/poses.mjs')
+  for(const [key,frames] of Object.entries(atlas.clips)) {
+    const clip=heroClips[key]
+    assert.equal(clip.count,frames.length,key)
+    assert.ok(clip.duration>0)
+    const visible=new Set()
+    for(let i=0;i<120;i++) visible.add(clipIndex(clip,clip.duration*i/120))
+    assert.equal(visible.size,frames.length,key)
+  }
+  assert.equal(clipIndex(heroClips.idle,heroClips.idle.duration),0)
+  assert.equal(clipIndex(heroClips.cut,2),heroClips.cut.count-1)
+})

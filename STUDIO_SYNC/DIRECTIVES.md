@@ -8,3 +8,7 @@ Revisión solicitada para el 15 de diciembre de 2026 a las 09:00 de Ciudad de M�
 4. Mantener módulos independientes y datos reproducibles en Canvas 2D y GitHub Pages. Incluir guardado, mapa, inventario, accesibilidad, multitáctil y controles de escritorio. Separar la simulación de la frecuencia de dibujado. Medir los perfiles sin extrapolar equipos físicos.
 5. Usar laboratorios funcionales de personaje, efectos, combate, escenario y rendimiento. Revisar cuadros completos, transparencias y ciclos a velocidad natural. Probar con Chromium, guardar capturas e informes con fallos y límites explícitos.
 6. Leer este archivo y las nuevas entradas al iniciar cada bloque. Actualizar los informes al cerrar hitos comprobados. Coordinar responsabilidades sin pisar archivos. Sincronizar la rama independiente si GitHub lo permite. Las nuevas directivas deben incluir fecha, ámbito y criterio de aceptación.
+
+## Operación Phoenix · 15 de diciembre de 2026
+
+Recuperar primero lo verificable, conservarlo en commits y sincronizar la rama mediante un PR en borrador. Nunca fusionar durante esta operación. Priorizar una sección terminable, pruebas integrales, arte provisional explícito y uso selectivo de colaboradores. Leer estas directivas antes de cada bloque y actualizar PROGRESS y HANDOFF tras cada hito. Este directorio es el canal de revisión asíncrona.

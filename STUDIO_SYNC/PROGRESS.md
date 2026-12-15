@@ -6,3 +6,7 @@ Rama de trabajo `desarrollo/umbral-de-las-brasas`. La raíz conserva la demo ant
 - `91803c1`. Simulación en pasos de 1/120 s, seis salas, puntos de descanso y combate inicial.
 - `5873dee`. Dibujos fuente, atlas de tres etapas y fuego independiente. Estado de arte provisional.
 - Se inició integración de la directiva de LANTO SP STUDIO. Las ediciones en desarrollo no deben sustituir la versión publicada hasta la revisión de calidad.
+
+## Phoenix · Recuperación
+
+Se verificaron 91803c1, 5873dee y d12d23e. El índice no contenía conflictos. Se guardan la portada, controles, ilustraciones, selector de poses y las pruebas halladas. Falta el arranque del capítulo en este hito.

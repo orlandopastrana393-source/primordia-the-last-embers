@@ -88,3 +88,98 @@ test('caer al vacío devuelve a tierra sin encadenar caídas', () => {
   run(g,1)
   assert.equal(p.hp,hp)
 })
+
+test('la silueta baja al agacharse y al deslizarse sin perder el apoyo', async()=>{
+  const motion=await import('../brasas/src/motion.mjs')
+  const g=new Game(), p=g.hero
+  const y=p.y
+  run(g,.08,{down:true})
+  assert.equal(p.crouch,true)
+  const low=motion.heroBox(p)
+  assert.equal(low.y+low.h,y)
+  run(g,.08)
+  assert.equal(p.crouch,false)
+  assert.ok(motion.heroBox(p).h>low.h+8)
+  const x=p.x
+  run(g,.15,{down:true,dash:true})
+  assert.ok(p.slide>0 && !p.dash)
+  assert.equal(p.y,y)
+  assert.ok(p.x-x>48)
+  assert.ok(motion.heroBox(p).h<=low.h)
+  run(g,.1,{jump:true})
+  assert.equal(p.slide,0)
+  assert.ok(p.y<y-25)
+  assert.equal(g.events.filter(e=>e.type==='slide').length,1)
+})
+
+test('girarse frena una sola vez y el impulso no puede repetirse deslizándose',()=>{
+  const g=new Game(), p=g.hero
+  run(g,.2,{axis:1})
+  run(g,.05,{axis:-1})
+  assert.ok(p.brake>0)
+  run(g,.2,{axis:-1})
+  assert.equal(p.face,-1)
+  assert.ok(p.vx<-100)
+  assert.equal(g.events.filter(e=>e.type==='brake').length,1)
+  run(g,.2,{dash:true})
+  run(g,.025)
+  run(g,.1,{down:true,dash:true})
+  assert.equal(p.slide,0)
+})
+
+test('al agarrarse se puede trepar y volver a saltar desde la cornisa',()=>{
+  const g=new Game(), p=g.hero
+  Object.assign(p,{x:928,y:365,ground:null,vx:228,vy:180})
+  run(g,.05,{axis:1})
+  assert.ok(p.ledge && !p.ground)
+  assert.ok(p.x<946 && p.y>354)
+  run(g,.15)
+  assert.ok(p.ledge)
+  run(g,.08,{up:true})
+  assert.ok(p.climb>0)
+  run(g,.21)
+  assert.ok(!p.ledge && p.ground)
+  assert.ok(p.x>946 && p.y===354)
+  g.step({jump:true})
+  assert.ok(p.vy<-300)
+})
+
+test('soltar la cornisa permite descender, saltar de pared y volver a tierra',()=>{
+  const g=new Game(),p=g.hero
+  Object.assign(p,{x:926,y:370,ground:null,vx:228,vy:110})
+  run(g,.07,{axis:1})
+  assert.ok(p.ledge)
+  run(g,.04,{down:true})
+  assert.equal(p.ledge,null)
+  run(g,.2,{axis:1})
+  assert.equal(p.wall,1)
+  assert.ok(p.vy>0 && p.vy<=106)
+  g.step({jump:true})
+  assert.ok(p.vx<-170 && p.vy<-400)
+  run(g,.78,{axis:-1,jump:true})
+  assert.ok(p.ground && p.x<860)
+})
+
+test('un aterrizaje largo emite un único impacto y no bloquea el salto',()=>{
+  const g=new Game(),p=g.hero
+  Object.assign(p,{y:170,vy:220,ground:null})
+  run(g,.42)
+  assert.ok(p.ground)
+  assert.ok(p.hardLand>0)
+  assert.equal(g.events.filter(e=>e.type==='hardLand').length,1)
+  run(g,.05,{jump:true})
+  assert.ok(p.vy<-300 && !p.hardLand)
+})
+
+test('el descenso atraviesa solo el soporte fino actual',()=>{
+  const g=new Game()
+  g.enter('nave')
+  const p=g.hero
+  Object.assign(p,{x:720,y:211,ground:g.room.floor[4]})
+  run(g,.45,{down:true,jump:true})
+  assert.equal(p.y,288)
+  assert.ok(p.ground)
+  run(g,.08)
+  run(g,.45,{down:true,jump:true})
+  assert.equal(p.y,360)
+})
