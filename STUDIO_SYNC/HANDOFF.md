@@ -10,3 +10,4 @@ Ninguno de los seis agentes estaba activo. De Motion quedaron seis pruebas nueva
 
 La rama y el [PR 1](https://github.com/orlandopastrana393-source/primordia-the-last-embers/pull/1) están disponibles en GitHub. Se añadieron scene.mjs y pruebas de cámara, movimiento y trepada. Falta conectar la interfaz, el combate ampliado, los actores y el sonido.
 Tras 10a74d2 hay nuevos atlas. Ejecutar node tools/ignis.mjs y node tools/beasts.mjs para reproducirlos. Pendiente de revisión del director.
+Después de a22db05 se integraron la biblioteca VFX, el combate, la progresión y el recorrido completo en simulación. La siguiente verificación corresponde a la interfaz pública.

@@ -1,4 +1,4 @@
-import { STEP, tick, clamp, approach } from './motion.mjs'
+import { STEP, tick, clamp, approach, heroBox } from './motion.mjs'
 
 export const SPECIES={
   salamandra:{name:'Salamandra de hollín',hp:48,w:77,h:36},
@@ -20,7 +20,7 @@ function warn(g,e,move,wind) {
   e.face=Math.sign(g.hero.x-e.x)||e.face
   e.target=g.hero.x
   e.aim=g.hero.y-24
-  g.emit('warning',{x:e.x,y:e.y-e.h,move})
+  g.emit('warning',{id:e.id,x:e.x,y:e.y-e.h,move,dir:e.face,duration:wind,target:e.target,aim:e.aim})
 }
 
 function bolt(g,e,angle,speed,kind='coal') {
@@ -36,7 +36,7 @@ function release(g,e) {
       e.rush=e.elite?.58:.32
       break
     case 'fan': {
-      const n=hard?3:2
+      const n=!e.elite?1:hard?3:2
       for(let i=-n;i<=n;i++) bolt(g,e,a+i*.24,hard?248:210,'echo')
       break
     }
@@ -55,19 +55,11 @@ function release(g,e) {
       break
     default: bolt(g,e,a,195)
   }
-  g.emit('launch',{x:e.x,y:e.y-e.h*.5,move:e.move})
+  g.emit('launch',{id:e.id,x:e.x,y:e.y-e.h*.5,move:e.move,dir:e.face})
   e.cd=e.elite?(hard?.95:1.27):e.type==='salamandra'?1.42:1.88
 }
 
 function guardian(g,e,dx) {
-  if(e.hp<e.maxHp*.5 && e.phase===1) {
-    e.phase=2
-    e.guard=.64
-    e.cd=.72
-    e.cycle=0
-    e.rush=e.wind=0
-    g.emit('phase',{x:e.x,y:e.y-e.h*.5})
-  }
   if(e.guard) return
   e.face=Math.sign(dx)||e.face
   e.x=approach(e.x,clamp(g.hero.x-e.face*75,e.left,e.right),STEP*(e.phase===1?56:87))
@@ -88,6 +80,13 @@ export function updateEnemies(g) {
     e.flash=tick(e.flash)
     e.stagger=tick(e.stagger)
     e.guard=tick(e.guard)
+    if(e.elite && e.hp<e.maxHp*.5 && e.phase===1) {
+      e.phase=2
+      e.guard=.64
+      e.cd=.72
+      e.cycle=e.rush=e.wind=e.stagger=0
+      g.emit('phase',{id:e.id,x:e.x,y:e.y-e.h*.5})
+    }
     if(e.stagger) continue
     if(e.wind>0) {
       e.wind=tick(e.wind)
@@ -98,7 +97,13 @@ export function updateEnemies(g) {
       e.rush=tick(e.rush)
       const speed=e.elite?545:363
       e.x=clamp(e.x+e.face*speed*STEP,e.left,e.right)
-      if(dist<e.w*.4+10 && p.y>e.y-e.h*.72 && p.y-36<e.y) g.hurt(e.elite?20:12,e.face)
+      const box=heroBox(p)
+      if(Math.abs(p.x-e.x)<e.w*.4+box.w/2 && p.y>e.y-e.h*.72 && box.y<e.y) {
+        if(g.hurt(e.elite?20:12,e.face)==='parry') {
+          e.rush=0
+          e.stagger=.42
+        }
+      }
       if(e.x===e.left || e.x===e.right) e.rush=0
       continue
     }
@@ -120,7 +125,10 @@ export function updateEnemies(g) {
       const goal=clamp(p.x-e.face*distance,e.left,e.right)
       e.x=approach(e.x,goal,STEP*65)
       e.origin=approach(e.origin,clamp(p.y-78,95,310),STEP*47)
-      if(!e.cd) warn(g,e,'shot',.67)
+      if(!e.cd) {
+        if(e.type==='ascua' && e.cycle++%2===0) warn(g,e,'fan',.82)
+        else warn(g,e,'shot',.67)
+      }
     } else {
       if(dist>63) e.x=approach(e.x,clamp(p.x,e.left,e.right),STEP*76)
       if(!e.cd) warn(g,e,dist<128 && Math.abs(p.y-e.y)<48?'charge':'shot',.56)

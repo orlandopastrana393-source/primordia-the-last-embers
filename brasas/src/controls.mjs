@@ -2,12 +2,12 @@ import {clamp} from './motion.mjs'
 
 export const DEFAULTS = Object.freeze({
   left:'KeyA',right:'KeyD',down:'KeyS',walk:'ControlLeft',jump:'Space',dash:'ShiftLeft',
-  attack:'KeyF',magic:'KeyQ',heal:'KeyH',form:'KeyR',interact:'KeyE',inventory:'KeyI',map:'KeyM',
+  attack:'KeyF',magic:'KeyQ',heal:'KeyH',form:'KeyR',interact:'KeyE',inventory:'KeyI',map:'KeyM',up:'KeyW',block:'KeyG',spin:'KeyC',ultimate:'KeyV',
 })
 export const ACTIONS = {
   left:'Izquierda',right:'Derecha',down:'Descender',walk:'Caminar',jump:'Salto',dash:'Impulso',
   attack:'Ataque / carga',magic:'Hechizo',heal:'Restaurar',form:'Forma solar',interact:'Interactuar',
-  inventory:'Inventario',map:'Mapa',
+  inventory:'Inventario',map:'Mapa',up:'Arriba / trepar',block:'Bloqueo',spin:'Giro',ultimate:'Definitiva',
 }
 
 export function keyName(code) {
@@ -25,7 +25,7 @@ export function assign(bindings,action,code) {
 
 export function preferences(raw) {
   const opts={
-    bindings:{...DEFAULTS},touch:'auto',volume:.7,music:.48,muted:false,scale:1,opacity:.84,mirror:false,
+    bindings:{...DEFAULTS},touch:'auto',ambient:.4,voices:.6,ui:.5,offset:0,lift:0,volume:.7,music:.48,contrast:false,muted:false,scale:1,opacity:.84,mirror:false,
     reduced:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches??false,
     guide:true,aim:true,quality:'normal',numbers:true,
   }
@@ -33,12 +33,12 @@ export function preferences(raw) {
   for(const k of Object.keys(DEFAULTS)){
     if(typeof raw.bindings?.[k]==='string') assign(opts.bindings,k,raw.bindings[k])
   }
-  for(const k of ['muted','mirror','reduced','guide','aim','numbers']) if(typeof raw[k]==='boolean') opts[k]=raw[k]
-  for(const [k,a,b] of [['volume',0,1],['music',0,1],['scale',.75,1.25],['opacity',.35,1]]) {
+  for(const k of ['muted','mirror','reduced','guide','aim','numbers','contrast']) if(typeof raw[k]==='boolean') opts[k]=raw[k]
+  for(const [k,a,b] of [['ambient',0,1],['ui',0,1],['voices',0,1],['offset',0,50],['lift',0,70],['volume',0,1],['music',0,1],['scale',.75,1.25],['opacity',.35,1]]) {
     if(Number.isFinite(raw[k])) opts[k]=clamp(raw[k],a,b)
   }
   if(['auto','on','off'].includes(raw.touch)) opts.touch=raw.touch
-  if(['normal','low'].includes(raw.quality)) opts.quality=raw.quality
+  if(['normal','low','high','ultra'].includes(raw.quality)) opts.quality=raw.quality
   return opts
 }
 
@@ -88,6 +88,7 @@ export class Controls {
       this.axis=clamp(dx/scale*1.15,-1,1)
       if(Math.abs(this.axis)<.16) this.axis=0
       this.down=dy/scale>.65
+      this.up=dy/scale<-.62
       this.stick.firstElementChild.style.transform='translate('+Math.round(dx*r/scale*(this.opts.mirror?-1:1))+'px,'+Math.round(dy*r/scale)+'px)'
     }
     this.stick.addEventListener('pointerdown',ev=>{
@@ -106,7 +107,7 @@ export class Controls {
 
   action(code) {
     const b=this.opts.bindings
-    return ({ArrowLeft:'left',ArrowRight:'right',ArrowDown:'down',ArrowUp:'jump'})[code] ||
+    return ({ArrowLeft:'left',ArrowRight:'right',ArrowDown:'down',ArrowUp:'up'})[code] ||
       Object.keys(b).find(k=>b[k]===code)
   }
   refresh() {
@@ -115,13 +116,14 @@ export class Controls {
     el.hidden=!this.mobile
     el.style.setProperty('--scale',o.scale)
     el.style.opacity=o.opacity
+    el.style.inset='0 '+o.offset+'px '+o.lift+'px'
     el.classList.toggle('mirror',o.mirror)
     document.body.classList.toggle('mobile',this.mobile)
   }
   center() {
     this.stickID=null
     this.axis=0
-    this.down=false
+    this.down=this.up=false
     this.stick.firstElementChild.style.transform=''
   }
   reset() {
@@ -132,12 +134,25 @@ export class Controls {
     for(const el of document.querySelectorAll('.held')) el.classList.remove('held')
   }
   read() {
-    const state={down:this.down}
+    const state={down:this.down,up:this.up}
     for(const code of this.keys) state[this.action(code)]=true
     for(const action of this.pointers.values()) state[action]=true
     for(const action of this.edge) state[action]=true
     this.edge.clear()
     state.axis=(Number(!!state.right)-Number(!!state.left))||this.axis
+    if(this.pad) {
+      for(const [key,v] of Object.entries(this.pad)) if(v && !state[key])state[key]=v
+    }
     return state
   }
+}
+
+export function readPad(pad) {
+  if(!pad)return {}
+  const on=i=>!!pad.buttons[i]?.pressed
+  const a=pad.axes[0]||0
+  return {axis:on(14)?1:on(15)?-1:Math.abs(a)>.2?a:0,up:on(12)||pad.axes[1]<-.6,
+    down:on(13)||pad.axes[1]>.6,jump:on(0),dash:on(1),attack:on(2),magic:on(3),
+    block:on(4),spin:on(5),form:on(6),ultimate:on(7),inventory:on(8),pause:on(9),
+    heal:on(10),interact:on(11)}
 }

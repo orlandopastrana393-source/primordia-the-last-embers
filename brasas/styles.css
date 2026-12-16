@@ -83,3 +83,72 @@ kbd,.key { display:inline-block; padding:.05em .47em; line-height:1.38; font-wei
 #stick i { width:49%; height:49%; border-radius:50%; border:1px solid #f9dea4; background:radial-gradient(circle at 40% 30%,#ffdfa3,#895338 85%) }
 #touch.mirror { transform:scaleX(-1) }
 #touch.mirror svg { transform:scaleX(-1) }
+#touch [data-action=block] {right:calc(var(--safe) + 2.58*var(--sz));bottom:calc(9% + var(--sz)*1.1)}
+#touch [data-action=spin] {left:calc(var(--safe) + 2.66*var(--sz));bottom:9%}
+#touch button[data-action=block],#touch button[data-action=spin] {height:calc(var(--sz)*.9);width:calc(var(--sz)*.9)}
+#veil { background:#090615bc; display:grid; place-items:center; padding:3vh var(--safe); touch-action:pan-y }
+#dialog { position:relative; width:min(580px,91vw); max-height:93vh; display:flex; align-items:center; flex-direction:column; padding:clamp(21px,4vh,45px) clamp(16px,3vw,40px); background:radial-gradient(ellipse at top,#322338,#171427 58%,#100e1c); box-shadow:0 0 0 4px #100d19,0 0 0 5px #886042,0 15px 90px #040310; border:1px solid #d09757; color:#f9e2be; font-size:var(--ui); text-align:center }
+#dialog:before,#dialog:after { content:""; position:absolute; width:13px; height:13px; border:1px solid #ffdc8b; background:#9c4625; transform:rotate(45deg); box-shadow:0 0 12px #d87834,inset 0 0 4px #ffc056 }
+#dialog:before { top:-8px } #dialog:after { bottom:-8px }
+#dialog.wide { width:min(845px,92vw) }
+#back { position:absolute; right:.7em; top:.65em; --icon:2.1em; font-size:1em }
+#back svg { width:1.05em; height:1.05em }
+h2 { font-weight:normal; letter-spacing:.03em; font-size:1.98em; margin:.18em 1.1em .43em; color:#ffe7b5; line-height:1.15 }
+#content { width:100%; overflow:auto; scrollbar-width:thin; scrollbar-color:#b97747 #151120; padding:3px 6px; overscroll-behavior:contain; line-height:1.45 }
+#content p { margin:.45em auto 1.1em; max-width:38em }
+#content button,#content a,select { display:inline-block; color:#ffe1af; border:1px solid #aa795571; border-radius:2px; padding:.5em .85em; background:#100f1f90; text-decoration:none }
+#content .primary,#content button:hover,#content a:hover,#content .chosen { background:linear-gradient(100deg,#421e29,#763828,#421e29); border-color:#eab676; color:#fff5d9 }
+#content .primary:hover { filter:brightness(1.3) }
+#content .stack { display:grid; gap:.52em; margin:auto; width:min(18em,90%) }
+#content .row,#content .tabs { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.54em; margin:.4em 0 }
+#content .tabs { margin:0 0 .85em; font-size:.85em }
+#content .hint,.hint { font-size:.85em; color:#d0c4c3; letter-spacing:.01em }
+#content .reward { color:#82f1dd }
+#content .fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.15em 1.25em; font-size:.91em }
+#content label { display:flex; align-items:center; text-align:left; justify-content:space-between; min-height:2.75em; border-bottom:1px solid #f5c98121; gap:.6em; color:#f0dfd2 }
+#content .fields input[type=range] { width:44%; margin:0; accent-color:#ef984f }
+input[type=checkbox] { accent-color:#f3a652; width:1.35em; height:1.35em }
+#content label button,select { font:inherit; min-width:5em; padding:.25em .44em; border-color:#cb925b91; background:#231a2c }
+#content .detail { text-align:left; padding:1em; margin:.6em auto; border-block:1px solid #ae80531f; background:#09071a61; color:#d6c6bc }
+.detail strong { color:#ffdb95 }
+#content .loot { display:grid; grid-template-columns:repeat(3,1fr); margin:1em auto; gap:.6em; align-items:center }
+#content .loot strong { display:block; font-size:1.45em; font-weight:normal; color:#ffd28b }
+#content .map { display:grid; grid-template-columns:repeat(3,1fr); align-items:center; gap:.25em 2em; font-size:.94em; margin:1em 0 }
+.map div { padding:.6em .15em; position:relative; background:#1c1a2b; color:#9a8d97; border:1px solid #4d3845 }
+.map .seen { border-color:#b78c5d; color:#ffdea5 }
+.map .here { border-color:#ffbc69; background:#70352b; color:white }
+.map .above:after,.map .below:before { content:''; width:1px; height:1.5em; background:#a37449; position:absolute; top:100%; left:50% }
+.map .below:before { top:auto; bottom:100% }
+.map .center:before,.map .center:after { content:''; height:1px; width:2em; background:#a37449; position:absolute; top:50%; right:100% }
+.map .center:after { left:100% }
+#content .map { row-gap:1.5em }
+#content summary { cursor:pointer; color:#f2bd76 }
+#content details { margin:.38em 0; text-align:left; background:#110f21; padding:.5em .9em }
+#content details p { margin:.5em 0 }
+#content .archive { text-align:left; display:grid; grid-template-columns:repeat(2,1fr); gap:.5em }
+.archive div { border-left:2px solid var(--tone); padding:.5em 1em; background:#08071666 }
+.archive span { display:block; color:#cdbfc3; font-size:.85em }
+.mobile #guide { max-width:46%; line-height:1.25; padding:.35em .6em; bottom:3% }
+.mobile #prompt { bottom:17%; max-width:42% }
+.mobile .stock button { padding-left:.2em; min-height:2.7em }
+.mobile #location { font-size:.8em }
+.contrast #content,.contrast #guide,.contrast .stock,.contrast #notice,.contrast #location,.contrast #boss { color:#fff; background:#090918f0 }
+.contrast #touch { opacity:1!important }
+#form .power { position:absolute; top:100%; margin-top:.7em; font-size:.65em; white-space:nowrap; background:#170e23d6; padding:.12em .48em; border-radius:4px }
+@media (max-height:510px) {
+  #choices { gap:.25em; margin-top:3vh }
+  #choices button { font-size:clamp(14px,4vh,20px); min-height:7.6vh; width:77% }
+  #dialog { padding:14px 20px }
+  #dialog h2 { font-size:1.56em; margin-bottom:.28em }
+  #brand { top:47% }
+  #vitals { font-size:.9em }
+  #hud .utilities { gap:9px }
+  #notice { top:20% }
+  #content .fields { font-size:.91em }
+  #touch { --btn:min(6.9vw,13vh) }
+}
+@media (orientation:portrait) and (max-aspect-ratio:4/5) {
+  #rotate { display:flex; background:#0b0916; align-items:center; flex-direction:column; justify-content:center; text-align:center; padding:1em; gap:2em }
+  #rotate svg { width:45px;height:45px; transform:rotate(30deg) }
+}
+@media (prefers-reduced-motion:reduce) { * { transition:none!important } }

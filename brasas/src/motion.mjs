@@ -82,7 +82,7 @@ export function moveHero(g, input, pressed) {
   const p = g.hero
   const axis = clamp(input.axis||0,-1,1)
   for (const k of ['stun','inv','dash','cool','land','airSpin','buffer','drop',
-    'brake','slide','hardLand']) p[k]=tick(p[k])
+    'brake','slide','hardLand','interaction']) p[k]=tick(p[k])
   if (p.ground) p.coyote=.105
   else p.coyote=tick(p.coyote)
   if (pressed.jump) p.buffer=.12

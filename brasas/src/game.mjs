@@ -1,4 +1,4 @@
-import { ROOMS, NOTES, restore } from './world.mjs'
+import { ROOMS, NOTES, restore, naraNote, vialCapacity } from './world.mjs'
 import { actions, advanceShots } from './combat.mjs'
 import { spawnEnemy, updateEnemies } from './enemies.mjs'
 import { STEP, moveHero } from './motion.mjs'
@@ -22,14 +22,18 @@ export class Game {
     s.spawn=marker ? spawn : 'inicio'
     const [x,y]=marker ? [marker.x,marker.y] : r.start
     const maxHp=100+s.memories.length*10
+    const maxVials=vialCapacity(s.taken.length)
+    const form=this.hero?.form??0
     this.hero={
-      x,y,maxHp,hp:this.hero?.hp??maxHp, vials:this.hero?.vials??2, safe:[x,y],
-      mana:this.hero?.mana??100, power:this.hero?.power??0, form:0,
+      x,y,maxHp,hp:this.hero?.hp??maxHp, maxVials,vials:this.hero?.vials??maxVials, safe:[x,y],
+      mana:this.hero?.mana??100, power:this.hero?.power??0, form,
+      stage:form?3:s.bells.includes('agua')?2:1,transform:0,revert:0,
+      block:false,parry:0,counter:0,interaction:0,
       ground:r.floor.find(f=>x>=f[0] && x<=f[1] && y===f[2]),
       face:x>r.width*.7?-1:1,vx:0,vy:0,extra:false,buffer:0,coyote:0,
       dash:0,cool:0,drop:0,land:0,airSpin:0,stun:0,inv:0,stride:0,
       crouch:false,slide:0,brake:0,hardLand:0,ledge:null,wall:0,climb:0,
-      attack:null,queue:0,charging:0,combo:0,comboTime:0,spellCool:0,
+      attack:null,queue:0,queuedMove:null,charging:0,combo:0,comboTime:0,spellCool:0,
     }
     this.enemies=r.spawns.map((enemy,i)=>spawnEnemy(enemy,id+i)).filter(e=>!s.slain.includes(e.id))
     this.embers=r.embers.map(([x,y],i)=>({x,y,id:id+i})).filter(e=>!s.taken.includes(e.id))
@@ -46,6 +50,23 @@ export class Game {
   hurt(damage,dir) {
     const p=this.hero
     if(p.inv || p.hp<=0) return
+    if(p.block && dir===-p.face) {
+      const contact={x:p.x+14*p.face,y:p.y-24,dir:p.face}
+      if(p.parry) {
+        p.parry=0
+        p.counter=.65
+        p.inv=.24
+        this.emit('parry',contact)
+        return 'parry'
+      }
+      damage=Math.ceil(damage*.25)
+      this.emit('block',{...contact,damage})
+      if(p.hp>damage) {
+        p.hp-=damage
+        p.inv=.42
+        return
+      }
+    }
     p.hp=Math.max(0,p.hp-damage)
     p.inv=1.05
     p.stun=.19
@@ -55,6 +76,8 @@ export class Game {
     p.slide=p.wall=p.climb=0
     p.ledge=null
     p.crouch=false
+    p.block=false
+    p.parry=p.counter=0
     p.attack=null
     this.emit('hurt',{damage})
     if(!p.hp) {
@@ -83,18 +106,22 @@ export class Game {
 
   interact(o) {
     const s=this.progress, p=this.hero
+    p.interaction=.3
     const notice = text=>this.emit('notice',{text})
     switch(o.kind) {
       case 'fire':
         p.hp=p.maxHp
         p.mana=100
-        p.vials=2
+        p.vials=p.maxVials
         s.spawn='fire'
         this.emit('rest')
         notice('Brasero encendido · Vitalidad restaurada')
         break
       case 'stone':
         this.emit('story',{note:NOTES[o.id]})
+        return
+      case 'npc':
+        this.emit('story',{note:naraNote(s)})
         return
       case 'memory':
         s.memories.push(o.id)
@@ -106,6 +133,11 @@ export class Game {
         if (this.enemies.some(e=>e.type==='custodio')) return notice('El Custodio aún guarda esta campana')
         s.bells.push(o.id)
         this.emit('bell',{id:o.id})
+        if(o.id==='agua') {
+          p.stage=2
+          p.transform=.4
+          this.emit('transform',{stage:2})
+        }
         if(o.id==='aire') p.power=100
         break
       case 'relic':
@@ -161,6 +193,12 @@ export class Game {
       this.progress.taken.push(orb.id)
       this.embers.splice(this.embers.indexOf(orb),1)
       this.emit('pickup',{x:orb.x,y:orb.y})
+      if(vialCapacity(this.progress.taken.length)>p.maxVials) {
+        p.maxVials++
+        p.vials++
+        this.emit('upgrade',{maxVials:p.maxVials})
+        this.emit('notice',{text:'Ascuas reunidas · Un vial adicional'})
+      }
       this.emit('save')
     }
   }

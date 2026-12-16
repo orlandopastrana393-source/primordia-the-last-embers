@@ -18,3 +18,7 @@ Tras 1e502cc se resolvieron los cinco fallos iniciales de movimiento. Se montaro
 ## Phoenix · Actores
 
 Se generaron 14 secuencias adicionales de Ignis y cinco ciclos de seis dibujos para la fauna y Nara. La inspección del Custodio detectó un guante mal reflejado. Se corrigió la coordenada del brazo izquierdo. Siete pruebas de arte y temporización cubren este bloque.
+
+## Phoenix · Combate y recorrido
+
+El ensayo chapter.test.mjs conduce a Ignis por las seis salas usando entradas de juego. Recoge la perla, habla con Nara, derrota a los dos guardianes y enciende el faro. El conjunto de simulación, arte, entrada, VFX y cámara suma 52 pruebas superadas en este hito.

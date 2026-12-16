@@ -21,3 +21,13 @@ test('cargar ajustes incompletos mantiene los controles utilizables',async()=>{
   assert.equal(opts.bindings.jump,'Space')
   assert.ok(opts.scale<=1.4 && opts.opacity>=.3 && opts.volume>=0)
 })
+
+test('mandos y tacto cubren combate y se conserva el perfil al recargar',async()=>{
+  const {preferences,readPad}=await import('../brasas/src/controls.mjs')
+  const o=preferences({quality:'ultra',ambient:.28,offset:15})
+  assert.equal(o.quality,'ultra')
+  assert.equal(o.offset,15)
+  assert.equal(o.ambient,.28)
+  const sample=readPad({axes:[.7,-.9],buttons:[{pressed:true}]})
+  assert.ok(sample.up && sample.axis>.5 && sample.jump)
+})

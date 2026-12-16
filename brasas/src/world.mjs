@@ -31,6 +31,7 @@ export const ROOMS = {
     ],
     things:[
       door(65,360,'puente','Volver al puente'), fire(450,360),
+      {kind:'npc',id:'nara',x:305,y:360,label:'Hablar con Nara'},
       door(720,360,'cripta','Bajar a la cripta'), door(720,211,'cima','Subir al campanario'),
       door(1325,213,'jardin','Cruzar al jardín'), stone(1130,360,'alas'),
       stone(132,216,'pacto'),
@@ -87,6 +88,16 @@ export const ROOMS = {
     lights:[[100,360],[880,360]],
   },
 }
+
+export function naraNote(s) {
+  if(s.relic) return ['Nara','¡Es la perla de mamá! Cuando la acerco al oído canta la misma canción que me arrullaba en la barca.']
+  if(s.bells.includes('aire')) return ['Nara','El agua y el aire cantan juntos. Sube por el arco central y enciende el faro. Mamá sabrá volver.']
+  if(s.bells.includes('agua')) return ['Nara','¡También la oí! Ahora puedes saltar en el aire. El arco de arriba, a la derecha, da al jardín.']
+  return ['Nara','Mi madre tocaba la campana de la cripta. Baja por el arco central. Si consigues que suene, quizá ella responda.']
+}
+
+export const VIAL_MILESTONES=[8,20]
+export const vialCapacity = count => 2+VIAL_MILESTONES.filter(n=>count>=n).length
 
 export const NOTES = {
   huida:['Último aviso','Si oís la tercera campanada, dejad las lámparas en el puente. Los barqueros contarán las luces para saber cuántos faltan.'],
